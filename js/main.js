@@ -3,9 +3,9 @@
 const translations = {
   zh: {
     skipLink: "跳到主要内容",
-    brandHome: "Hina 作品集首页",
-    pageTitle: "Hina · 嵌入式与全栈开发作品集",
-    pageDescription: "Hina 的嵌入式、IoT、移动端与全栈开发作品集。",
+    brandHome: "BG8LRR 作品集首页",
+    pageTitle: "BG8LRR · 嵌入式与全栈开发作品集",
+    pageDescription: "BG8LRR 的嵌入式、IoT、移动端与全栈开发作品集。",
     navLabel: "主要导航",
     navAbout: "能力",
     navWork: "项目",
@@ -17,7 +17,7 @@ const translations = {
     languageToggleLabel: "切换语言",
     personalInfo: "个人信息",
     heroTitle: "把复杂系统，<em>做成能被使用的产品。</em>",
-    heroLead: "我是 Hina，一名连接硬件、固件、客户端与后端的开发者。我的工作重点不是把技术名词堆在一起，而是把一个想法推进到可测试、可交付、可继续维护。",
+    heroLead: "我是 BG8LRR，一名连接硬件、固件、客户端与后端的开发者。我的工作重点不是把技术名词堆在一起，而是把一个想法推进到可测试、可交付、可继续维护。",
     heroViewWork: "查看代表项目",
     heroDownload: "下载项目 ZIP",
     factBasedIn: "所在地",
@@ -99,7 +99,7 @@ const translations = {
     contactTitle: "有一个复杂但值得做的想法？<br /><span>我们可以从一张图开始。</span>",
     profileDownload: "下载可分享简介",
     projectDownload: "下载项目 ZIP",
-    footerLeft: "Hina · Embedded / Software / IoT",
+    footerLeft: "BG8LRR · Embedded / Software / IoT",
     footerRight: "Built for the web",
     closeLightbox: "关闭图片预览",
     modalKicker: "Project visual",
@@ -117,9 +117,9 @@ const translations = {
   },
   en: {
     skipLink: "Skip to main content",
-    brandHome: "Hina portfolio home",
-    pageTitle: "Hina · Embedded & Full-stack Portfolio",
-    pageDescription: "Hina’s portfolio of embedded, IoT, mobile, and full-stack development work.",
+    brandHome: "BG8LRR portfolio home",
+    pageTitle: "BG8LRR · Embedded & Full-stack Portfolio",
+    pageDescription: "BG8LRR’s portfolio of embedded, IoT, mobile, and full-stack development work.",
     navLabel: "Primary navigation",
     navAbout: "Capabilities",
     navWork: "Work",
@@ -131,7 +131,7 @@ const translations = {
     languageToggleLabel: "Switch language",
     personalInfo: "Personal information",
     heroTitle: "Make complex systems into <em>usable products.</em>",
-    heroLead: "I’m Hina, a developer who connects hardware, firmware, clients, and backends. My focus is not stacking technical terms—it’s moving an idea toward something testable, shippable, and maintainable.",
+    heroLead: "I’m BG8LRR, a developer who connects hardware, firmware, clients, and backends. My focus is not stacking technical terms—it’s moving an idea toward something testable, shippable, and maintainable.",
     heroViewWork: "View selected work",
     heroDownload: "Download project ZIP",
     factBasedIn: "Based in",
@@ -213,7 +213,7 @@ const translations = {
     contactTitle: "Have a complex idea worth making?<br /><span>We can start with one diagram.</span>",
     profileDownload: "Download shareable profile",
     projectDownload: "Download project ZIP",
-    footerLeft: "Hina · Embedded / Software / IoT",
+    footerLeft: "BG8LRR · Embedded / Software / IoT",
     footerRight: "Built for the web",
     closeLightbox: "Close image preview",
     modalKicker: "Project visual",
@@ -254,7 +254,7 @@ const realPortfolioGallery = [
 
 function readSavedLanguage() {
   try {
-    const savedLanguage = window.localStorage.getItem("hina-portfolio-language");
+    const savedLanguage = window.localStorage.getItem("bg8lrr-portfolio-language");
     return savedLanguage === "en" ? "en" : "zh";
   } catch (error) {
     return "zh";
@@ -508,7 +508,7 @@ function applyLanguage(nextLanguage) {
   }
 
   try {
-    window.localStorage.setItem("hina-portfolio-language", currentLanguage);
+    window.localStorage.setItem("bg8lrr-portfolio-language", currentLanguage);
   } catch (error) {
     // Language switching still works when storage is unavailable.
   }
