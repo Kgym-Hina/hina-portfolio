@@ -8,8 +8,8 @@
 .
 ├── index.html                         # 网站入口
 ├── css/styles.css                     # 全部页面样式
-├── js/main.js                         # 导航、筛选、图片灯箱与滚动动画
-├── assets/images/                     # 本地作品图（SVG，可替换为真实截图）
+├── js/main.js                         # 导航、筛选、语言切换、图片灯箱与滚动动画
+├── assets/images/                     # 首页 SVG 预览与本地真实作品截图
 ├── downloads/hina-portfolio-profile.html # 浏览器下载/打印用简介
 ├── downloads/hina-portfolio-site.zip    # 浏览器下载用项目压缩包
 ├── .github/workflows/pages.yml        # GitHub Pages 自动部署
@@ -36,7 +36,9 @@ python3 -m http.server 4173
 
 ## 图片与下载
 
-- 当前图片是本地原创 SVG 示意图，保证 GitHub Pages 无外部图片依赖；将真实截图替换到 `assets/images/` 并保持文件名即可。
+- 首页项目卡片继续使用本地原创 SVG 示意图；点击卡片后，灯箱会展示随仓库发布的 3 张真实 Upwork 作品截图。
+- 真实截图来自 Chrome 当前打开的 Upwork 公开作品集页面，已复制到仓库本地，因此 GitHub Pages 不依赖 Upwork 登录态或临时 URL。
+- 页面右上角支持中文 / English 切换，选择会保存在当前浏览器中。
 - 首页的“下载简介”按钮使用浏览器原生 `download` 能力下载 `downloads/hina-portfolio-profile.html`。下载后可在浏览器打开并打印为 PDF，再上传到需要 PDF 的平台。
 - 首页的“下载 ZIP”按钮直接下载 `downloads/hina-portfolio-site.zip`，适合在 Dia 浏览器中保存完整网站项目。
 - 仓库发布到 GitHub 后，也可以通过 GitHub 的 **Code → Download ZIP** 下载整个网站项目。

@@ -1,23 +1,302 @@
 "use strict";
 
+const translations = {
+  zh: {
+    skipLink: "跳到主要内容",
+    brandHome: "Hina 作品集首页",
+    pageTitle: "Hina · 嵌入式与全栈开发作品集",
+    pageDescription: "Hina 的嵌入式、IoT、移动端与全栈开发作品集。",
+    navLabel: "主要导航",
+    navAbout: "能力",
+    navWork: "项目",
+    navProcess: "方法",
+    navContact: "联系",
+    navDownload: "下载 ZIP",
+    navOpen: "打开导航",
+    navClose: "关闭导航",
+    languageToggleLabel: "切换语言",
+    personalInfo: "个人信息",
+    heroTitle: "把复杂系统，<em>做成能被使用的产品。</em>",
+    heroLead: "我是 Hina，一名连接硬件、固件、客户端与后端的开发者。我的工作重点不是把技术名词堆在一起，而是把一个想法推进到可测试、可交付、可继续维护。",
+    heroViewWork: "查看代表项目",
+    heroDownload: "下载项目 ZIP",
+    factBasedIn: "所在地",
+    factLocation: "重庆 · 中国",
+    factFocus: "专长",
+    factContact: "联系",
+    factEmail: "发一封邮件 ↗",
+    heroVisualLabel: "Tree Tilt 设备监测界面预览",
+    treeTiltImageAlt: "Tree Tilt 树木倾斜监测仪表盘示意图",
+    visualCaption: "<span>端到端</span> 从数据采集到可理解的决策界面",
+    capabilityKicker: "01 / Capability",
+    capabilityTitle: "一条完整链路，<br /><span>四种视角。</span>",
+    capabilityLead: "从板级 Bring-up 到移动端交付，我习惯站在系统整体看问题：哪里需要更稳定的接口，哪里需要更清楚的反馈，哪里值得先做一个小而真实的验证。",
+    capability1Title: "设备与固件",
+    capability1Desc: "ESP32、STM32、nRF52、FreeRTOS、传感器采集、低功耗、BLE、LoRaWAN、MQTT 与硬件联调。",
+    capability2Title: "客户端与桌面端",
+    capability2Desc: "Flutter / Dart、Android、Electron、macOS 工具、设备配置界面与实时数据展示。",
+    capability3Title: "后端与数据",
+    capability3Desc: "C# / ASP.NET Core、Node.js / TypeScript、PostgreSQL、Supabase、WebSocket 与 API 设计。",
+    capability4Title: "交付与沟通",
+    capability4Desc: "把技术问题整理成可复现的测试、明确的方案和客户可以做决定的信息。",
+    workKicker: "02 / Selected work",
+    workTitle: "从一颗传感器，<br /><span>到一整套体验。</span>",
+    workLead: "这些项目展示我如何处理真实约束：设备不稳定、数据需要解释、业务还在变化，以及最后必须交付给真实的人使用。",
+    filterLabel: "按领域筛选项目",
+    filterAll: "全部项目",
+    filterEmbedded: "嵌入式 / IoT",
+    filterApp: "移动端 / 全栈",
+    filterDesktop: "桌面工具",
+    openImage: "打开图片",
+    responsibilityLabel: "我负责",
+    valueLabel: "带来的价值",
+    featureLabel: "主要功能",
+    projectLabel: "项目内容",
+    project1Title: "Tree Tilt <span>树木倾斜与风暴摇晃监测</span>",
+    project1ModalTitle: "Tree Tilt · 树木倾斜与风暴摇晃监测",
+    project1Summary: "面向户外树木状态监测的物联网原型，从传感器采集、运动指标到移动端展示，完成一套可实际测试的端到端方案。",
+    project1Detail1: "设备端采集与 BLE 通信、Android 测试 App、实时状态展示、Shake Index 方案、LoRaWAN 扩展与电池寿命评估。",
+    project1Detail2: "让传感器原始数据变成客户可以直接理解和验证的测试界面，减少固件与验证工具之间的断层。",
+    project1ModalDescription: "nRF52840 + ADXL362 + BLE 的端到端 IoT POC",
+    project1ImageAlt: "Tree Tilt 树木倾斜监测仪表盘",
+    project2Title: "NEX-A200 / NEX-C100 <span>人流与环境感知设备</span>",
+    project2ModalTitle: "NEX-A200 / NEX-C100 · 人流与环境感知设备",
+    project2Summary: "面向实际部署环境的传感设备，涉及人员检测、ToF、环境传感和 LoRa 通信，覆盖原型验证到硬件调试。",
+    project2Detail1: "围绕 STM32U0、RAK3172、PIR、VL53L5CX、SHT41 进行硬件与固件联调，处理初始化、复位脚、板级连接和返修问题。",
+    project2Detail2: "能从原理图、器件、供电与焊接一路追到固件现象，并把故障原因和处理方案翻译成客户能决策的信息。",
+    project2ModalDescription: "STM32U0 + ToF + LoRaWAN 的设备 Bring-up 与现场验证",
+    project2ImageAlt: "NEX-A200 人流与环境感知设备示意图",
+    project3Title: "LAOLINKS <span>跨境物流管理平台 MVP</span>",
+    project3ModalTitle: "LAOLINKS · 跨境物流管理平台 MVP",
+    project3Summary: "围绕物流业务的多角色平台原型，覆盖移动端界面、数据管理、后端和实时能力，为后续业务扩展预留结构。",
+    project3Detail1: "使用 Flutter / Dart 构建跨平台客户端，实现角色登录、Driver / Shipper 数据管理、货源列表和筛选等核心模块。",
+    project3Detail2: "从业务需求快速拆出可落地的 MVP，同时处理客户端状态、数据模型与后端接口，不把交付停在 UI Demo。",
+    project3ModalDescription: "Flutter 客户端 + Serverpod / PostgreSQL 后端",
+    project3ImageAlt: "LAOLINKS 跨境物流管理平台界面示意图",
+    project4Title: "macOS 工作机会通知工具 <span>把信息变成及时行动</span>",
+    project4ModalTitle: "macOS 工作机会通知工具",
+    project4Summary: "为提升自由职业平台信息获取效率开发的桌面工具，负责定时抓取、去重、通知、快捷复制和 DMG 打包。",
+    project4Detail1: "本地保存登录会话、定时刷新职位信息、去重、接入 macOS 原生通知，并支持打开原始页面和快速复制。",
+    project4Detail2: "把浏览器会话、网络请求、本地存储和系统通知整合成一个能真正服务于日常工作流的桌面闭环。",
+    project4ModalDescription: "Electron / Node.js 桌面自动化工具",
+    project4ImageAlt: "macOS 工作机会通知工具界面示意图",
+    project5Title: "自行车码表 <span>在资源受限设备上做出好体验</span>",
+    project5ModalTitle: "自行车码表 · 嵌入式交互设备",
+    project5Summary: "以 ESP32-S3 为主控，结合 FreeRTOS 与 LVGL 构建设备端 UI，并规划导航、健康数据、传感器接入与移动端配套。",
+    project5Detail1: "多任务架构、设备端交互界面、传感器与户外状态管理，同时关注续航和长期维护。",
+    project5Detail2: "把嵌入式实时系统、图形界面和产品交互放在同一个持续迭代的个人项目里验证。",
+    project5ModalDescription: "ESP32-S3 + FreeRTOS + LVGL 的个人长期项目",
+    project5ImageAlt: "自行车码表嵌入式交互设备示意图",
+    imageNote: "首页卡片保留本地 SVG 示意图；点击项目后可在灯箱中查看从 Chrome 里保存的真实作品素材。",
+    processKicker: "03 / Process",
+    processTitle: "让每一个交接点，<br /><span>都看得见。</span>",
+    processLead: "好的系统不只在代码里。它还体现在测试怎么复现、状态怎么解释、需求怎么收敛，以及下一位接手的人能不能继续推进。",
+    process1: "先把目标、约束和可以验证的最小结果说清楚。",
+    process2: "把设备、数据、客户端和接口之间的边界接起来。",
+    process3: "用真实数据、真实设备和可复现的测试验证假设。",
+    process4: "整理文档、交付包和下一步，让项目可以继续生长。",
+    contactKicker: "04 / Contact",
+    contactTitle: "有一个复杂但值得做的想法？<br /><span>我们可以从一张图开始。</span>",
+    profileDownload: "下载可分享简介",
+    projectDownload: "下载项目 ZIP",
+    footerLeft: "Hina · Embedded / Software / IoT",
+    footerRight: "Built for the web",
+    closeLightbox: "关闭图片预览",
+    modalKicker: "Project visual",
+    realGalleryTitle: "真实作品素材",
+    realGallerySource: "来自 Chrome 中 Upwork 公开作品集",
+    realPollutionTitle: "Pollution Map · 香港污染感知导航地图",
+    realPollutionDescription: "来自 Upwork 作品集：Flutter / Hong Kong map experience",
+    realPollutionAlt: "Pollution Map 香港污染感知导航地图真实作品截图",
+    realAgriTitle: "AgriTech ERP · 多平台农业管理系统",
+    realAgriDescription: "来自 Upwork 作品集：多平台农业业务管理界面",
+    realAgriAlt: "AgriTech ERP 多平台农业管理系统真实作品截图",
+    realSurveillanceTitle: "Surveillance System · 警务监控集成系统",
+    realSurveillanceDescription: "来自 Upwork 作品集：.NET / ASP.NET / Blazor 系统界面",
+    realSurveillanceAlt: "Surveillance System 警务监控集成系统真实作品截图",
+  },
+  en: {
+    skipLink: "Skip to main content",
+    brandHome: "Hina portfolio home",
+    pageTitle: "Hina · Embedded & Full-stack Portfolio",
+    pageDescription: "Hina’s portfolio of embedded, IoT, mobile, and full-stack development work.",
+    navLabel: "Primary navigation",
+    navAbout: "Capabilities",
+    navWork: "Work",
+    navProcess: "Process",
+    navContact: "Contact",
+    navDownload: "Download ZIP",
+    navOpen: "Open navigation",
+    navClose: "Close navigation",
+    languageToggleLabel: "Switch language",
+    personalInfo: "Personal information",
+    heroTitle: "Make complex systems into <em>usable products.</em>",
+    heroLead: "I’m Hina, a developer who connects hardware, firmware, clients, and backends. My focus is not stacking technical terms—it’s moving an idea toward something testable, shippable, and maintainable.",
+    heroViewWork: "View selected work",
+    heroDownload: "Download project ZIP",
+    factBasedIn: "Based in",
+    factLocation: "Chongqing · China",
+    factFocus: "Focus",
+    factContact: "Contact",
+    factEmail: "Send an email ↗",
+    heroVisualLabel: "Tree Tilt monitoring interface preview",
+    treeTiltImageAlt: "Tree Tilt monitoring dashboard illustration",
+    visualCaption: "<span>End to end</span> From raw sensor data to a clear decision interface",
+    capabilityKicker: "01 / Capability",
+    capabilityTitle: "One complete chain,<br /><span>four ways of seeing.</span>",
+    capabilityLead: "From board bring-up to mobile delivery, I look at the whole system: where an interface needs to be more reliable, where feedback needs to be clearer, and where a small, real validation is the best next step.",
+    capability1Title: "Devices & firmware",
+    capability1Desc: "ESP32, STM32, nRF52, FreeRTOS, sensor acquisition, low power, BLE, LoRaWAN, MQTT, and hardware bring-up.",
+    capability2Title: "Clients & desktop",
+    capability2Desc: "Flutter / Dart, Android, Electron, macOS tools, device configuration interfaces, and live data displays.",
+    capability3Title: "Backend & data",
+    capability3Desc: "C# / ASP.NET Core, Node.js / TypeScript, PostgreSQL, Supabase, WebSocket, and API design.",
+    capability4Title: "Delivery & communication",
+    capability4Desc: "Turn technical problems into reproducible tests, clear options, and information clients can act on.",
+    workKicker: "02 / Selected work",
+    workTitle: "From one sensor,<br /><span>to a complete experience.</span>",
+    workLead: "These projects show how I work with real constraints: unstable devices, data that needs interpretation, changing business needs, and the requirement to ship something real people can use.",
+    filterLabel: "Filter work by discipline",
+    filterAll: "All work",
+    filterEmbedded: "Embedded / IoT",
+    filterApp: "Apps / Full stack",
+    filterDesktop: "Desktop tools",
+    openImage: "Open image",
+    responsibilityLabel: "My role",
+    valueLabel: "Value delivered",
+    featureLabel: "Key features",
+    projectLabel: "Project scope",
+    project1Title: "Tree Tilt <span>Tree tilt & storm-shake monitoring</span>",
+    project1ModalTitle: "Tree Tilt · Tree tilt & storm-shake monitoring",
+    project1Summary: "An IoT prototype for outdoor tree health monitoring, taking a testable end-to-end path from sensor capture and motion metrics to a mobile display.",
+    project1Detail1: "Device-side capture and BLE communication, an Android test app, live status, the Shake Index concept, LoRaWAN extension, and battery-life evaluation.",
+    project1Detail2: "Turned raw sensor data into a test interface clients could understand and validate, reducing the gap between firmware and verification tools.",
+    project1ModalDescription: "End-to-end IoT POC with nRF52840 + ADXL362 + BLE",
+    project1ImageAlt: "Tree Tilt monitoring dashboard",
+    project2Title: "NEX-A200 / NEX-C100 <span>People-flow & environmental sensing</span>",
+    project2ModalTitle: "NEX-A200 / NEX-C100 · People-flow & environmental sensing",
+    project2Summary: "Sensor devices for real deployment environments, spanning people detection, ToF, environmental sensing, and LoRa communication from prototype validation through hardware debugging.",
+    project2Detail1: "Hardware and firmware integration around STM32U0, RAK3172, PIR, VL53L5CX, and SHT41, including initialization, reset pins, board connections, and rework issues.",
+    project2Detail2: "Traced symptoms from schematics, components, power, and soldering through to firmware, then translated root causes and fixes into decision-ready information.",
+    project2ModalDescription: "Device bring-up and field validation with STM32U0 + ToF + LoRaWAN",
+    project2ImageAlt: "NEX-A200 people-flow and environmental sensing device illustration",
+    project3Title: "LAOLINKS <span>Cross-border logistics MVP</span>",
+    project3ModalTitle: "LAOLINKS · Cross-border logistics MVP",
+    project3Summary: "A multi-role logistics platform prototype spanning mobile UI, data management, backend services, and real-time capabilities, with room for future business growth.",
+    project3Detail1: "Built the cross-platform client in Flutter / Dart, including role-based login, Driver / Shipper data management, freight listings, and filtering.",
+    project3Detail2: "Turned business requirements into a shippable MVP while handling client state, data models, and backend APIs instead of stopping at a UI demo.",
+    project3ModalDescription: "Flutter client + Serverpod / PostgreSQL backend",
+    project3ImageAlt: "LAOLINKS cross-border logistics platform interface illustration",
+    project4Title: "macOS job alert tool <span>Turn information into timely action</span>",
+    project4ModalTitle: "macOS job alert tool",
+    project4Summary: "A desktop tool built to improve information flow on freelance platforms, covering scheduled fetching, deduplication, notifications, quick copy, and DMG packaging.",
+    project4Detail1: "Stored local login sessions, refreshed job information on a schedule, removed duplicates, connected native macOS notifications, and opened or copied source details quickly.",
+    project4Detail2: "Connected browser sessions, network requests, local storage, and system notifications into a desktop loop that supports a real daily workflow.",
+    project4ModalDescription: "Electron / Node.js desktop automation tool",
+    project4ImageAlt: "macOS job alert tool interface illustration",
+    project5Title: "Bike computer <span>A better experience on constrained hardware</span>",
+    project5ModalTitle: "Bike computer · Embedded interaction device",
+    project5Summary: "An ESP32-S3 device UI built with FreeRTOS and LVGL, with navigation, health data, sensor input, and a companion mobile experience planned around it.",
+    project5Detail1: "A multi-task architecture, device-side interaction, sensor and outdoor-state management, with attention to battery life and long-term maintenance.",
+    project5Detail2: "A continuing personal project for validating embedded real-time systems, graphics, and product interaction together.",
+    project5ModalDescription: "Long-running personal project with ESP32-S3 + FreeRTOS + LVGL",
+    project5ImageAlt: "Bike computer embedded interaction device illustration",
+    imageNote: "The homepage cards keep local SVG illustrations; click a project to browse the real portfolio images saved from Chrome.",
+    processKicker: "03 / Process",
+    processTitle: "Make every handoff,<br /><span>visible.</span>",
+    processLead: "A good system is more than code. It also shows up in reproducible tests, explainable states, focused requirements, and a clear path for the next person to keep moving.",
+    process1: "Make the goal, constraints, and smallest verifiable result explicit.",
+    process2: "Connect the boundaries between devices, data, clients, and APIs.",
+    process3: "Validate assumptions with real data, real devices, and reproducible tests.",
+    process4: "Package the docs, handoff, and next step so the project can keep growing.",
+    contactKicker: "04 / Contact",
+    contactTitle: "Have a complex idea worth making?<br /><span>We can start with one diagram.</span>",
+    profileDownload: "Download shareable profile",
+    projectDownload: "Download project ZIP",
+    footerLeft: "Hina · Embedded / Software / IoT",
+    footerRight: "Built for the web",
+    closeLightbox: "Close image preview",
+    modalKicker: "Project visual",
+    realGalleryTitle: "Real portfolio images",
+    realGallerySource: "From the public Upwork portfolio open in Chrome",
+    realPollutionTitle: "Pollution Map · Pollution-aware navigation map",
+    realPollutionDescription: "From the Upwork portfolio: a Flutter / Hong Kong map experience",
+    realPollutionAlt: "Real Pollution Map portfolio screenshot",
+    realAgriTitle: "AgriTech ERP · Multi-platform agricultural management",
+    realAgriDescription: "From the Upwork portfolio: a multi-platform agricultural management interface",
+    realAgriAlt: "Real AgriTech ERP portfolio screenshot",
+    realSurveillanceTitle: "Surveillance System · Police surveillance integration",
+    realSurveillanceDescription: "From the Upwork portfolio: a .NET / ASP.NET / Blazor system interface",
+    realSurveillanceAlt: "Real Surveillance System portfolio screenshot",
+  },
+};
+
+const realPortfolioGallery = [
+  {
+    src: "assets/images/upwork-pollution-map.jpg",
+    titleKey: "realPollutionTitle",
+    descriptionKey: "realPollutionDescription",
+    altKey: "realPollutionAlt",
+  },
+  {
+    src: "assets/images/upwork-agritech-erp.jpg",
+    titleKey: "realAgriTitle",
+    descriptionKey: "realAgriDescription",
+    altKey: "realAgriAlt",
+  },
+  {
+    src: "assets/images/upwork-surveillance-system.jpg",
+    titleKey: "realSurveillanceTitle",
+    descriptionKey: "realSurveillanceDescription",
+    altKey: "realSurveillanceAlt",
+  },
+];
+
+function readSavedLanguage() {
+  try {
+    const savedLanguage = window.localStorage.getItem("hina-portfolio-language");
+    return savedLanguage === "en" ? "en" : "zh";
+  } catch (error) {
+    return "zh";
+  }
+}
+
+let currentLanguage = readSavedLanguage();
+
+function getText(key) {
+  return translations[currentLanguage][key] || translations.zh[key] || key;
+}
+
 document.documentElement.classList.add("js");
 
 const navToggle = document.querySelector(".nav-toggle");
 const siteNav = document.querySelector(".site-nav");
+const languageToggle = document.querySelector(".language-toggle");
+
+function updateAriaLabels() {
+  document.querySelectorAll("[data-i18n-aria-label]").forEach((element) => {
+    let key = element.dataset.i18nAriaLabel;
+    if (element === navToggle) {
+      key = navToggle.getAttribute("aria-expanded") === "true" ? "navClose" : "navOpen";
+    }
+    const label = getText(key);
+    if (label) element.setAttribute("aria-label", label);
+  });
+}
 
 function closeNav() {
   if (!navToggle || !siteNav) return;
   navToggle.setAttribute("aria-expanded", "false");
-  navToggle.setAttribute("aria-label", "打开导航");
   siteNav.classList.remove("is-open");
+  updateAriaLabels();
 }
 
 if (navToggle && siteNav) {
   navToggle.addEventListener("click", () => {
     const isOpen = navToggle.getAttribute("aria-expanded") === "true";
     navToggle.setAttribute("aria-expanded", String(!isOpen));
-    navToggle.setAttribute("aria-label", isOpen ? "打开导航" : "关闭导航");
     siteNav.classList.toggle("is-open", !isOpen);
+    updateAriaLabels();
   });
 
   siteNav.querySelectorAll("a").forEach((link) => {
@@ -78,15 +357,96 @@ const lightbox = document.querySelector("#lightbox");
 const lightboxImage = document.querySelector("#lightbox-image");
 const lightboxTitle = document.querySelector("#lightbox-title");
 const lightboxDescription = document.querySelector("#lightbox-description");
+const realGalleryGrid = document.querySelector("#real-gallery-grid");
 const galleryTriggers = document.querySelectorAll(".gallery-trigger");
 const closeLightboxButtons = document.querySelectorAll("[data-lightbox-close]");
 
 let lastFocusedElement = null;
+let activeTrigger = null;
+let activeRealImageIndex = null;
+
+function setLightboxContent(imageSource, title, description, altText) {
+  if (!lightboxImage || !lightboxTitle || !lightboxDescription) return;
+  lightboxImage.src = imageSource;
+  lightboxImage.alt = altText || title || getText("closeLightbox");
+  lightboxTitle.textContent = title || getText("modalKicker");
+  lightboxDescription.textContent = description || "";
+}
+
+function renderRealGallery() {
+  if (!realGalleryGrid) return;
+
+  realGalleryGrid.replaceChildren();
+
+  realPortfolioGallery.forEach((item, index) => {
+    const button = document.createElement("button");
+    const image = document.createElement("img");
+    const label = document.createElement("span");
+
+    button.className = "real-gallery-item";
+    button.type = "button";
+    button.dataset.realIndex = String(index);
+    button.setAttribute("aria-label", getText(item.titleKey));
+    button.classList.toggle("is-active", activeRealImageIndex === index);
+
+    image.src = item.src;
+    image.alt = getText(item.altKey);
+    image.width = 1000;
+    image.height = 750;
+    image.loading = "lazy";
+
+    label.textContent = getText(item.titleKey);
+    button.append(image, label);
+
+    button.addEventListener("click", () => {
+      activeRealImageIndex = index;
+      setLightboxContent(
+        item.src,
+        getText(item.titleKey),
+        getText(item.descriptionKey),
+        getText(item.altKey),
+      );
+      renderRealGallery();
+    });
+
+    realGalleryGrid.append(button);
+  });
+}
+
+function getTriggerText(trigger, field) {
+  const key = trigger.dataset[`${field}Key`];
+  if (key) return getText(key);
+  return trigger.getAttribute(`data-${field}-${currentLanguage}`) || trigger.dataset[field] || "";
+}
+
+function refreshLightboxContent() {
+  if (!activeTrigger) return;
+
+  if (activeRealImageIndex !== null) {
+    const item = realPortfolioGallery[activeRealImageIndex];
+    setLightboxContent(
+      item.src,
+      getText(item.titleKey),
+      getText(item.descriptionKey),
+      getText(item.altKey),
+    );
+  } else {
+    const activeImage = activeTrigger.querySelector("img");
+    setLightboxContent(
+      activeTrigger.dataset.image,
+      getTriggerText(activeTrigger, "title"),
+      getTriggerText(activeTrigger, "description"),
+      getText(activeImage?.dataset.i18nAlt || "") || activeTrigger.dataset.title,
+    );
+  }
+}
 
 function closeLightbox() {
-  if (!lightbox) return;
+  if (!lightbox || lightbox.hidden) return;
   lightbox.hidden = true;
   document.body.classList.remove("is-locked");
+  activeTrigger = null;
+  activeRealImageIndex = null;
   if (lastFocusedElement) lastFocusedElement.focus();
 }
 
@@ -94,10 +454,10 @@ function openLightbox(trigger) {
   if (!lightbox || !lightboxImage || !lightboxTitle || !lightboxDescription) return;
 
   lastFocusedElement = trigger;
-  lightboxImage.src = trigger.dataset.image;
-  lightboxImage.alt = trigger.dataset.title || "项目图片预览";
-  lightboxTitle.textContent = trigger.dataset.title || "项目图片预览";
-  lightboxDescription.textContent = trigger.dataset.description || "";
+  activeTrigger = trigger;
+  activeRealImageIndex = null;
+  refreshLightboxContent();
+  renderRealGallery();
   lightbox.hidden = false;
   document.body.classList.add("is-locked");
   lightbox.querySelector(".lightbox-close")?.focus();
@@ -118,5 +478,52 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
+function applyLanguage(nextLanguage) {
+  currentLanguage = nextLanguage === "en" ? "en" : "zh";
+  document.documentElement.lang = currentLanguage === "en" ? "en" : "zh-CN";
+  document.title = getText("pageTitle");
+  const metaDescription = document.querySelector('meta[name="description"]');
+  if (metaDescription) metaDescription.content = getText("pageDescription");
+
+  document.querySelectorAll("[data-i18n]").forEach((element) => {
+    const value = getText(element.dataset.i18n);
+    if (element.dataset.i18nHtml === "true") {
+      element.innerHTML = value;
+    } else {
+      element.textContent = value;
+    }
+  });
+
+  document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
+    element.alt = getText(element.dataset.i18nAlt);
+  });
+
+  updateAriaLabels();
+
+  document.querySelectorAll("[data-lang-option]").forEach((option) => {
+    option.classList.toggle("is-active", option.dataset.langOption === currentLanguage);
+  });
+  if (languageToggle) {
+    languageToggle.setAttribute("aria-pressed", String(currentLanguage === "en"));
+  }
+
+  try {
+    window.localStorage.setItem("hina-portfolio-language", currentLanguage);
+  } catch (error) {
+    // Language switching still works when storage is unavailable.
+  }
+
+  renderRealGallery();
+  if (lightbox && !lightbox.hidden) refreshLightboxContent();
+}
+
+if (languageToggle) {
+  languageToggle.addEventListener("click", () => {
+    applyLanguage(currentLanguage === "zh" ? "en" : "zh");
+  });
+}
+
 const currentYear = document.querySelector("#current-year");
 if (currentYear) currentYear.textContent = String(new Date().getFullYear());
+
+applyLanguage(currentLanguage);
