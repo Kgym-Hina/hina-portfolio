@@ -751,9 +751,8 @@ h1 em {
 }
 
 .project-card {
-  display: grid;
-  grid-template-columns: minmax(300px, 0.88fr) minmax(0, 1.12fr);
-  min-height: 465px;
+  display: block;
+  min-height: 0;
   overflow: hidden;
   background: var(--paper);
   border: 1px solid var(--line);
@@ -768,11 +767,7 @@ h1 em {
 }
 
 .project-card-reverse {
-  grid-template-columns: minmax(0, 1.12fr) minmax(300px, 0.88fr);
-}
-
-.project-card-reverse .project-visual {
-  order: 2;
+  display: block;
 }
 
 .project-card.is-hidden {
@@ -781,8 +776,8 @@ h1 em {
 
 .project-visual {
   position: relative;
-  min-height: 100%;
-  padding: 27px;
+  min-height: 0;
+  padding: 22px;
   overflow: hidden;
 }
 
@@ -820,7 +815,8 @@ h1 em {
   z-index: 1;
   display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
+  aspect-ratio: 1.88;
   padding: 0;
   overflow: hidden;
   color: #fff;
@@ -842,7 +838,7 @@ h1 em {
 .gallery-trigger img {
   width: 100%;
   height: 100%;
-  min-height: 410px;
+  min-height: 0;
   object-fit: cover;
   transition: transform 600ms var(--ease), filter 300ms ease;
 }
@@ -888,8 +884,7 @@ h1 em {
 .project-body {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  padding: 42px 45px;
+  padding: 36px 44px 42px;
 }
 
 .project-topline {
@@ -982,6 +977,129 @@ h1 em {
 
 .image-note {
   margin: 19px 0 0;
+  color: #8995a7;
+  font-size: 11px;
+}
+
+.upwork-evidence {
+  margin-top: 104px;
+  padding-top: 82px;
+  border-top: 1px solid var(--line);
+}
+
+.upwork-heading {
+  margin-bottom: 34px;
+}
+
+.upwork-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.upwork-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 32px rgba(30, 49, 87, 0.05);
+  transition: transform 280ms var(--ease), box-shadow 280ms ease;
+}
+
+.upwork-card:hover {
+  box-shadow: var(--shadow);
+  transform: translateY(-4px);
+}
+
+.upwork-card-visual {
+  position: relative;
+  padding: 14px;
+  overflow: hidden;
+}
+
+.visual-mint { background: linear-gradient(145deg, #2c6969, #7dc4a9); }
+.visual-ochre { background: linear-gradient(145deg, #766749, #b19a6b); }
+.visual-rose { background: linear-gradient(145deg, #744c54, #b9787a); }
+
+.upwork-gallery-trigger {
+  aspect-ratio: 1.45;
+  border-radius: 13px;
+}
+
+.upwork-gallery-trigger img {
+  min-height: 0;
+  object-fit: cover;
+}
+
+.upwork-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 23px 24px 25px;
+}
+
+.upwork-card-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.upwork-card-label,
+.upwork-card-index {
+  color: var(--blue-deep);
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.upwork-card-index {
+  color: #a0aabc;
+}
+
+.upwork-card h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(1.2rem, 1.6vw, 1.55rem);
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+}
+
+.upwork-summary {
+  margin: 14px 0 0;
+  color: #58657a;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.upwork-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 12px;
+  margin-top: auto;
+  padding-top: 20px;
+  color: #6f7c90;
+  font-size: 10px;
+  line-height: 1.45;
+  border-top: 1px solid var(--line);
+}
+
+.upwork-card-meta span:first-child {
+  color: var(--blue-deep);
+  font-weight: 750;
+}
+
+.upwork-card-meta span:last-child {
+  color: #9aa5b5;
+}
+
+.upwork-note {
+  margin: 18px 0 0;
   color: #8995a7;
   font-size: 11px;
 }
@@ -1132,9 +1250,9 @@ h1 em {
 .lightbox-panel {
   position: relative;
   z-index: 1;
-  display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(320px, 0.75fr);
-  width: min(1080px, 100%);
+  display: flex;
+  width: min(960px, 100%);
+  flex-direction: column;
   max-height: min(720px, calc(100vh - 48px));
   overflow: auto;
   background: #101a32;
@@ -1145,14 +1263,16 @@ h1 em {
 
 .lightbox-primary {
   display: flex;
+  flex: 0 0 auto;
   min-width: 0;
+  min-height: clamp(260px, 45vh, 470px);
   background: #dfe6f1;
 }
 
 .lightbox-primary > img {
   width: 100%;
-  height: 100%;
-  min-height: 380px;
+  height: clamp(260px, 45vh, 470px);
+  min-height: 0;
   object-fit: contain;
   background: #dfe6f1;
 }
@@ -1161,11 +1281,10 @@ h1 em {
   display: flex;
   min-width: 0;
   flex-direction: column;
-  overflow: auto;
 }
 
 .lightbox-caption {
-  padding: 36px 30px;
+  padding: 32px 34px 24px;
   color: #fff;
 }
 
@@ -1187,7 +1306,8 @@ h1 em {
 }
 
 .real-gallery {
-  padding: 0 30px 30px;
+  padding: 0 34px 34px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .real-gallery-heading {
@@ -1212,14 +1332,15 @@ h1 em {
 
 .real-gallery-grid {
   display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
 }
 
 .real-gallery-item {
-  display: grid;
-  grid-template-columns: 72px minmax(0, 1fr);
-  align-items: center;
+  display: flex;
+  align-items: stretch;
   gap: 10px;
+  flex-direction: column;
   width: 100%;
   padding: 0;
   color: #aab6ca;
@@ -1230,8 +1351,9 @@ h1 em {
 }
 
 .real-gallery-item img {
-  width: 72px;
-  height: 54px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   border: 1px solid rgba(255, 255, 255, 0.13);
   border-radius: 8px;
@@ -1249,7 +1371,7 @@ h1 em {
 .real-gallery-item.is-active img {
   border-color: var(--mint);
   opacity: 1;
-  transform: translateX(2px);
+  transform: translateY(-2px);
 }
 
 .real-gallery-item:hover span,
@@ -1306,18 +1428,8 @@ h1 em {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .project-card,
-  .project-card-reverse {
-    grid-template-columns: 1fr;
-  }
-
-  .project-card-reverse .project-visual {
-    order: 0;
-  }
-
-  .project-visual,
-  .gallery-trigger img {
-    min-height: 340px;
+  .project-visual {
+    padding: 18px;
   }
 
   .project-body {
@@ -1459,6 +1571,19 @@ h1 em {
     gap: 15px;
   }
 
+  .upwork-evidence {
+    margin-top: 82px;
+    padding-top: 64px;
+  }
+
+  .upwork-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .upwork-card-visual {
+    padding: 12px;
+  }
+
   .process-step {
     min-height: 210px;
     padding: 21px 16px 22px;
@@ -1480,12 +1605,12 @@ h1 em {
   }
 
   .lightbox-panel {
-    grid-template-columns: 1fr;
     max-height: calc(100vh - 28px);
   }
 
   .lightbox-primary > img {
-    min-height: auto;
+    height: min(58vw, 360px);
+    min-height: 220px;
   }
 
   .lightbox-caption {
@@ -1568,9 +1693,8 @@ h1 em {
     margin-bottom: 24px;
   }
 
-  .project-visual,
-  .gallery-trigger img {
-    min-height: 245px;
+  .project-visual {
+    padding: 10px;
   }
 
   .project-columns {
@@ -1579,6 +1703,10 @@ h1 em {
   }
 
   .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .real-gallery-grid {
     grid-template-columns: 1fr;
   }
 
