@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hina · 个人作品集</title>
+<style>
+  :root{
+    --bg:#f7f8fb; --card:#ffffff; --text:#172033; --muted:#67748a;
+    --line:#e7eaf0; --accent:#315efb; --accent2:#6c5ce7; --soft:#eef3ff;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+  .hero{padding:84px 0 52px;background:linear-gradient(135deg,#ffffff 0%,#f1f5ff 55%,#f7f0ff 100%);border-bottom:1px solid var(--line)}
+  .hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:42px;align-items:end}
+  .eyebrow{font-size:14px;font-weight:700;color:var(--accent);letter-spacing:.12em;text-transform:uppercase}
+  h1{font-size:58px;line-height:1.04;margin:12px 0 18px;letter-spacing:-.03em}
+  .lead{font-size:20px;color:#44506a;max-width:720px;margin:0}
+  .contact{background:rgba(255,255,255,.78);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:20px;padding:20px 22px;box-shadow:0 16px 38px rgba(33,47,91,.08)}
+  .contact div{margin:6px 0;color:#47536a;font-size:14px}
+  .contact strong{color:var(--text)}
+  .pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+  .pill{background:white;border:1px solid #dfe5f1;border-radius:999px;padding:8px 12px;font-size:13px;color:#3b4761}
+  section{padding:64px 0}
+  .section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:26px}
+  .section-head h2{margin:0;font-size:32px;letter-spacing:-.02em}
+  .section-head p{margin:0;color:var(--muted);max-width:620px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .cap{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;min-height:170px}
+  .cap h3{margin:0 0 10px;font-size:18px}.cap p{margin:0;color:var(--muted);font-size:14px}
+  .projects{display:grid;gap:22px}
+  .project{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:0 8px 24px rgba(33,47,91,.04);overflow:hidden}
+  .project-shell{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(280px,.72fr);gap:34px;align-items:center}
+  .project-content{min-width:0}
+  .project-gallery{position:relative;height:300px;min-width:0;perspective:1100px;outline:none;cursor:pointer}
+  .project-gallery::after{content:"悬停 / 选中查看全部";position:absolute;left:50%;bottom:-7px;transform:translateX(-50%);font-size:11px;color:#94a0b4;letter-spacing:.04em;white-space:nowrap;opacity:.8}
+  .shot{position:absolute;left:50%;top:50%;width:76%;aspect-ratio:4/3;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.8);box-shadow:0 22px 44px rgba(34,46,83,.18);transition:transform .42s cubic-bezier(.2,.8,.2,1),filter .32s ease,opacity .32s ease,box-shadow .32s ease;transform-style:preserve-3d;background:#e9edf5}
+  .shot svg{width:100%;height:100%;display:block}
+  .shot:nth-child(1){z-index:1;transform:translate(-66%,-50%) rotateY(15deg) rotateZ(-7deg) translateZ(-42px);filter:blur(5px) saturate(.7);opacity:.68}
+  .shot:nth-child(2){z-index:3;transform:translate(-50%,-50%) translateZ(30px);filter:none;opacity:1}
+  .shot:nth-child(3){z-index:2;transform:translate(-34%,-50%) rotateY(-15deg) rotateZ(7deg) translateZ(-38px);filter:blur(5px) saturate(.7);opacity:.68}
+  .project-gallery:hover .shot,.project-gallery:focus .shot,.project-gallery:focus-within .shot{filter:none;opacity:1;box-shadow:0 24px 54px rgba(34,46,83,.2)}
+  .project-gallery:hover .shot:nth-child(1),.project-gallery:focus .shot:nth-child(1),.project-gallery:focus-within .shot:nth-child(1){transform:translate(-90%,-51%) rotateY(6deg) rotateZ(-5deg) translateZ(0)}
+  .project-gallery:hover .shot:nth-child(2),.project-gallery:focus .shot:nth-child(2),.project-gallery:focus-within .shot:nth-child(2){transform:translate(-50%,-53%) translateZ(24px) scale(1.03)}
+  .project-gallery:hover .shot:nth-child(3),.project-gallery:focus .shot:nth-child(3),.project-gallery:focus-within .shot:nth-child(3){transform:translate(-10%,-51%) rotateY(-6deg) rotateZ(5deg) translateZ(0)}
+  .project-top{display:flex;justify-content:space-between;gap:24px;align-items:flex-start}
+  .project h3{font-size:24px;margin:0 0 8px;letter-spacing:-.01em}
+  .project .meta{color:var(--muted);font-size:13px;white-space:nowrap;background:#f7f8fc;border-radius:999px;padding:7px 10px}
+  .project p{color:#4b576d;margin:13px 0 0}
+  .project-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:20px}
+  .label{font-size:12px;font-weight:800;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;margin-bottom:7px}
+  ul{margin:0;padding-left:20px;color:#4b576d}
+  li{margin:5px 0}
+  .stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .tag{font-size:12px;background:var(--soft);color:#3652a4;border-radius:8px;padding:6px 9px}
+  footer{padding:30px 0 48px;color:#7b8799;font-size:13px;text-align:center}
+  @media(max-width:900px){.project-shell{grid-template-columns:1fr}.project-gallery{height:270px;max-width:560px;width:100%;margin:4px auto 8px}}
+  @media(max-width:820px){.hero-grid,.grid3,.project-grid{grid-template-columns:1fr}.hero{padding-top:56px}h1{font-size:42px}.contact{margin-top:8px}.project-top{flex-direction:column}.project .meta{white-space:normal}.project{padding:22px}.project-gallery{height:240px}.shot{width:70%}}
+  @media print{body{background:white}.hero{padding:42px 0 26px}.wrap{max-width:none;padding:0 18mm}section{padding:28px 0}.project,.cap,.contact{break-inside:avoid;box-shadow:none}.project{padding:20px}.project-shell{grid-template-columns:1fr}.project-gallery{display:none}.grid3{gap:10px}.projects{gap:12px}footer{padding-bottom:0}}
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Portfolio · Embedded / Software / IoT</div>
+        <h1>Hina<br>个人作品集</h1>
+        <p class="lead">嵌入式与全栈开发者，能够从硬件、固件、通信协议一路做到桌面端、移动端和后端服务。相比只做某一层，我更擅长把一个“能跑的想法”真正做成可测试、可交付、可继续维护的产品。</p>
+        <div class="pills">
+          <span class="pill">Flutter / Dart</span><span class="pill">C# / .NET</span><span class="pill">ESP32 / STM32</span><span class="pill">FreeRTOS</span><span class="pill">BLE / LoRaWAN / MQTT</span><span class="pill">Node.js / TypeScript</span>
+        </div>
+      </div>
+      <aside class="contact">
+        <div><strong>邮箱</strong>　haotrip05@gmail.com</div>
+        <div><strong>电话</strong>　+86 159 2332 3966</div>
+        <div><strong>GitHub</strong>　github.com/kgym-hina</div>
+        <div><strong>所在地</strong>　重庆</div>
+        <div><strong>方向</strong>　嵌入式 / IoT / 桌面端 / 移动端 / 后端</div>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <div class="section-head"><h2>我能做什么</h2><p>不是把技术名词堆成一堵墙，而是覆盖从设备到软件的完整链路。项目需要哪一层，我就把哪一层接起来。</p></div>
+        <div class="grid3">
+          <div class="cap"><h3>嵌入式与设备端</h3><p>ESP32、STM32、nRF52、FreeRTOS、传感器采集、低功耗、BLE、LoRaWAN、MQTT、硬件联调与 PCB Bring-up。</p></div>
+          <div class="cap"><h3>客户端与桌面端</h3><p>Flutter / Dart、Android、macOS 桌面工具、Electron、设备配置界面、实时数据展示、安装包交付。</p></div>
+          <div class="cap"><h3>后端与系统集成</h3><p>C# / ASP.NET Core、Node.js / TypeScript、PostgreSQL、Supabase、WebSocket，以及软硬件系统的接口设计与联调。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head"><h2>代表项目</h2><p>以下项目均以真实开发或交付为背景，重点展示“我具体负责了什么”，而不是给每块开发板配一首史诗。</p></div>
+        <div class="projects">
+
+          <article class="project"><div class="project-shell"><div class="project-content">
+            <div class="project-top"><div><h3>Tree Tilt · 树木倾斜与风暴摇晃监测 POC</h3><p>面向户外树木状态监测的物联网原型，从传感器采集、算法数据到移动端展示，完成一套可实际测试的端到端方案。</p></div><div class="meta">NexAscent · IoT POC</div></div>
+            <div class="project-grid"><div><div class="label">我的工作</div><ul><li>基于 nRF52840 + ADXL362 完成设备端采集与 BLE 通信。</li><li>设计传感器数据流程和实时运动状态展示逻辑。</li><li>开发 Android 测试 App，用于设备连接、数据显示和参数验证。</li><li>参与 Shake Index 指标方案、LoRaWAN 扩展和电池寿命评估。</li><li>完成样机整理、测试与交付文档。</li></ul></div><div><div class="label">价值</div><ul><li>把传感器原始数据转化为客户能直接理解和验证的测试界面。</li><li>软硬件同步推进，减少“固件能跑但没有工具测试”的常见断层。</li><li>按 POC 节奏快速迭代，并根据客户反馈及时调整功能范围。</li></ul></div></div>
+            <div class="stack"><span class="tag">nRF52840</span><span class="tag">ADXL362</span><span class="tag">BLE</span><span class="tag">Android</span><span class="tag">LoRaWAN</span><span class="tag">Low Power</span></div>
+          </div><div class="project-gallery" tabindex="0" aria-label="Tree Tilt 项目图片集"><div class="shot" tabindex="0"><svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="设备原型 占位图">
+          <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#315efb"/><stop offset="1" stop-color="#6c5ce7"/></linearGradient></defs>
+          <rect width="640" height="480" fill="#f6f8fc"/><rect x="26" y="26" width="588" height="428" rx="28" fill="white" stroke="#e7eaf0"/>
+          <rect x="52" y="52" width="536" height="250" rx="20" fill="url(#g1)" opacity=".96"/>
+          <circle cx="94" cy="92" r="10" fill="white" opacity=".92"/><circle cx="126" cy="92" r="10" fill="white" opacity=".62"/><circle cx="158" cy="92" r="10" fill="white" opacity=".38"/>
+          <path d="M92 238 C156 170, 224 260, 302 184 S448 152, 548 220" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" opacity=".82"/>
+          <rect x="52" y="328" width="260" height="18" rx="9" fill="#24314f" opacity=".9"/><rect x="52" y="362" width="426" height="12" rx="6" fill="#b7c1d3"/><rect x="52" y="388" width="346" height="12" rx="6" fill="#d1d7e2"/>
+          <text x="566" y="430" text-anchor="end" font-size="24" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-weight="700" fill="#22304d">设备原型</text>
+          <text x="566" y="454" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" fill="#7b8799">占位图片 · 后续可替换真实截图</text>
+        </svg></div><div class="shot" tabindex="0"><svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Android App 占位图">
+          <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#315efb"/><stop offset="1" stop-color="#6c5ce7"/></linearGradient></defs>
+          <rect width="640" height="480" fill="#f6f8fc"/><rect x="26" y="26" width="588" height="428" rx="28" fill="white" stroke="#e7eaf0"/>
+          <rect x="52" y="52" width="536" height="250" rx="20" fill="url(#g2)" opacity=".96"/>
+          <circle cx="94" cy="92" r="10" fill="white" opacity=".92"/><circle cx="126" cy="92" r="10" fill="white" opacity=".62"/><circle cx="158" cy="92" r="10" fill="white" opacity=".38"/>
+          <path d="M92 238 C156 170, 224 260, 302 184 S448 152, 548 220" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" opacity=".82"/>
+          <rect x="52" y="328" width="260" height="18" rx="9" fill="#24314f" opacity=".9"/><rect x="52" y="362" width="426" height="12" rx="6" fill="#b7c1d3"/><rect x="52" y="388" width="346" height="12" rx="6" fill="#d1d7e2"/>
+          <text x="566" y="430" text-anchor="end" font-size="24" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-weight="700" fill="#22304d">Android App</text>
+          <text x="566" y="454" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" fill="#7b8799">占位图片 · 后续可替换真实截图</text>
+        </svg></div><div class="shot" tabindex="0"><svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="数据监测 占位图">
+          <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#315efb"/><stop offset="1" stop-color="#6c5ce7"/></linearGradient></defs>
+          <rect width="640" height="480" fill="#f6f8fc"/><rect x="26" y="26" width="588" height="428" rx="28" fill="white" stroke="#e7eaf0"/>
+          <rect x="52" y="52" width="536" height="250" rx="20" fill="url(#g3)" opacity=".96"/>
+          <circle cx="94" cy="92" r="10" fill="white" opacity=".92"/><circle cx="126" cy="92" r="10" fill="white" opacity=".62"/><circle cx="158" cy="92" r="10" fill="white" opacity=".38"/>
+          <path d="M92 238 C156 170, 224 260, 302 184 S448 152, 548 220" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" opacity=".82"/>
+          <rect x="52" y="328" width="260" height="18" rx="9" fill="#24314f" opacity=".9"/><rect x="52" y="362" width="426" height="12" rx="6" fill="#b7c1d3"/><rect x="52" y="388" width="346" height="12" rx="6" fill="#d1d7e2"/>
+          <text x="566" y="430" text-anchor="end" font-size="24" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-weight="700" fill="#22304d">数据监测</text>
+          <text x="566" y="454" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" fill="#7b8799">占位图片 · 后续可替换真实截图</text>
+        </svg></div></div></div></article>
+
+          <article class="project"><div class="project-shell"><div class="project-content">
+            <div class="project-top"><div><h3>NEX-A200 / NEX-C100 · 人流与环境感知设备</h3><p>面向实际部署环境的传感设备，涉及人员检测、ToF、环境传感和 LoRa 通信，覆盖原型验证到硬件调试。</p></div><div class="meta">NexAscent · Embedded</div></div>
+            <div class="project-grid"><div><div class="label">我的工作</div><ul><li>围绕 STM32U0、RAK3172、PIR、VL53L5CX、SHT41 等器件进行硬件与固件联调。</li><li>处理 ToF 初始化、复位脚、板级连接与返修等真实 Bring-up 问题。</li><li>完成样机测试，并和海外客户同步故障原因、处理方案与交付状态。</li><li>结合实际部署约束持续修改方案，而不是只停留在实验桌面。</li></ul></div><div><div class="label">价值</div><ul><li>具备从原理图/器件到固件现象的跨层排查能力。</li><li>能把技术问题转化成客户可理解的沟通与决策信息。</li><li>熟悉小批量样机阶段经常出现的器件、焊接、供电和接口问题。</li></ul></div></div>
+            <div class="stack"><span class="tag">STM32U073</span><span class="tag">VL53L5CX</span><span class="tag">PIR</span><span class="tag">SHT41</span><span class="tag">RAK3172</span><span class="tag">LoRaWAN</span></div>
+          </div><div class="project-gallery" tabindex="0" aria-label="NEX-A200 / NEX-C100 项目图片集"><div class="shot" tabindex="0"><svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PCB / 模组 占位图">
+          <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#047857"/><stop offset="1" stop-color="#14b8a6"/></linearGradient></defs>
+          <rect width="640" height="480" fill="#f6f8fc"/><rect x="26" y="26" width="588" height="428" rx="28" fill="white" stroke="#e7eaf0"/>
+          <rect x="52" y="52" width="536" height="250" rx="20" fill="url(#g1)" opacity=".96"/>
+          <circle cx="94" cy="92" r="10" fill="white" opacity=".92"/><circle cx="126" cy="92" r="10" fill="white" opacity=".62"/><circle cx="158" cy="92" r="10" fill="white" opacity=".38"/>
+          <path d="M92 238 C156 170, 224 260, 302 184 S448 152, 548 220" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" opacity=".82"/>
+          <rect x="52" y="328" width="260" height="18" rx="9" fill="#24314f" opacity=".9"/><rect x="52" y="362" width="426" height="12" rx="6" fill="#b7c1d3"/><rect x="52" y="388" width="346" height="12" rx="6" fill="#d1d7e2"/>
+          <text x="566" y="430" text-anchor="end" font-size="24" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-weight="700" fill="#22304d">PCB / 模组</text>
+          <text x="566" y="454" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" fill="#7b8799">占位图片 · 后续可替换真实截图</text>
+        </svg></div><div class="shot" tabindex="0"><svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="传感器调试 占位图">
+          <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#047857"/><stop offset="1" stop-color="#14b8a6"/></linearGradient></defs>
+          <rect width="640" height="480" fill="#f6f8fc"/><rect x="26" y="26" width="588" height="428" rx="28" fill="white" stroke="#e7eaf0"/>
+          <rect x="52" y="52" width="536" height="250" rx="20" fill="url(#g2)" opacity=".96"/>
+          <circle cx="94" cy="92" r="10" fill="white" opacity=".92"/><circle cx="126" cy="92" r="10" fill="white" opacity=".62"/><circle cx="158" cy="92" r="10" fill="white" opacity=".38"/>
+          <path d="M92 238 C156 170, 224 260, 302 184 S448 152, 548 220" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" opacity=".82"/>
+          <rect x="52" y="328" width="260" height="18" rx="9" fill="#24314f" opacity=".9"/><rect x="52" y="362" width="426" height="12" rx="6" fill="#b7c1d3"/><rect x="52" y="388" width="346" height="12" rx="6" fill="#d1d7e2"/>
+          <text x="566" y="430" text-anchor="end" font-size="24" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-weight="700" fill="#22304d">传感器调试</text>
+          <text x="566" y="454" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" fill="#7b8799">占位图片 · 后续可替换真实截图</text>
+        </svg></div><div class="shot" tabindex="0"><svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="现场部署 占位图">
+          <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#047857"/><stop offset="1" stop-color="#14b8a6"/></linearGradient></defs>
+          <rect width="640" height="480" fill="#f6f8fc"/><rect x="26" y="26" width="588" height="428" rx="28" fill="white" stroke="#e7eaf0"/>
+          <rect x="52" y="52" width="536" height="250" rx="20" fill="url(#g3)" opacity=".96"/>
+          <circle cx="94" cy="92" r="10" fill="white" opacity=".92"/><circle cx="126" cy="92" r="10" fill="white" opacity=".62"/><circle cx="158" cy="92" r="10" fill="white" opacity=".38"/>
+          <path d="M92 238 C156 170, 224 260, 302 184 S448 152, 548 220" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" opacity=".82"/>
+          <rect x="52" y="328" width="260" height="18" rx="9" fill="#24314f" opacity=".9"/><rect x="52" y="362" width="426" height="12" rx="6" fill="#b7c1d3"/><rect x="52" y="388" width="346" height="12" rx="6" fill="#d1d7e2"/>
+          <text x="566" y="430" text-anchor="end" font-size="24" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-weight="700" fill="#22304d">现场部署</text>
+          <text x="566" y="454" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" fill="#7b8799">占位图片 · 后续可替换真实截图</text>
+        </svg></div></div></div></article>
+
+          <article class="project"><div class="project-shell"><div class="project-content">
+            <div class="project-top"><div><h3>LAOLINKS · 跨境物流管理平台 MVP</h3><p>围绕物流业务的多角色平台原型，覆盖移动端界面、数据管理、后端和实时能力，为后续业务扩展预留结构。</p></div><div class="meta">Flutter · Full Stack</div></div>
+            <div class="project-grid"><div><div class="label">我的工作</div><ul><li>使用 Flutter / Dart 构建跨平台客户端。</li><li>实现角色登录、Driver / Shipper 数据管理、货源列表、筛选等核心模块。</li><li>使用 Serverpod + PostgreSQL 组织后端数据与业务接口。</li><li>为 WebSocket / Supabase Realtime / Firebase 等实时方案预留扩展能力。</li></ul></div><div><div class="label">价值</div><ul><li>能够从业务需求快速拆出可落地的 MVP。</li><li>不仅做 UI，同时处理客户端状态、数据模型和后端接口。</li><li>适合需要后续继续迭代，而不是“一次性 Demo”的项目。</li></ul></div></div>
+            <div class="stack"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Serverpod</span><span class="tag">PostgreSQL</span><span class="tag">WebSocket</span></div>
+          </div><div class="project-gallery" tabindex="0" aria-label="LAOLINKS 项目图片集"><div class="shot" tabindex="0"><svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="客户端界面 占位图">
+          <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f62fe"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+          <rect width="640" height="480" fill="#f6f8fc"/><rect x="26" y="26" width="588" height="428" rx="28" fill="white" stroke="#e7eaf0"/>
+          <rect x="52" y="52" width="536" height="250" rx="20" fill="url(#g1)" opacity=".96"/>
+          <circle cx="94" cy="92" r="10" fill="white" opacity=".92"/><circle cx="126" cy="92" r="10" fill="white" opacity=".62"/><circle cx="158" cy="92" r="10" fill="white" opacity=".38"/>
+          <path d="M92 238 C156 170, 224 260, 302 184 S448 152, 548 220" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" opacity=".82"/>
+          <rect x="52" y="328" width="260" height="18" rx="9" fill="#24314f" opacity=".9"/><rect x="52" y="362" width="426" height="12" rx="6" fill="#b7c1d3"/><rect x="52" y="388" width="346" height="12" rx="6" fill="#d1d7e2"/>
+          <text x="566" y="430" text-anchor="end" font-size="24" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-weight="700" fill="#22304d">客户端界面</text>
+          <text x="566" y="454" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" fill="#7b8799">占位图片 · 后续可替换真实截图</text>
+        </svg></div><div class="shot" tabindex="0"><svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="业务流程 占位图">
+          <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f62fe"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+          <rect width="640" height="480" fill="#f6f8fc"/><rect x="26" y="26" width="588" height="428" rx="28" fill="white" stroke="#e7eaf0"/>
+          <rect x="52" y="52" width="536" height="250" rx="20" fill="url(#g2)" opacity=".96"/>
+          <circle cx="94" cy="92" r="10" fill="white" opacity=".92"/><circle cx="126" cy="92" r="10" fill="white" opacity=".62"/><circle cx="158" cy="92" r="10" fill="white" opacity=".38"/>
+          <path d="M92 238 C156 170, 224 260, 302 184 S448 152, 548 220" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" opacity=".82"/>
+          <rect x="52" y="328" width="260" height="18" rx="9" fill="#24314f" opacity=".9"/><rect x="52" y="362" width="426" height="12" rx="6" fill="#b7c1d3"/><rect x="52" y="388" width="346" height="12" rx="6" fill="#d1d7e2"/>
+          <text x="566" y="430" text-anchor="end" font-size="24" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-weight="700" fill="#22304d">业务流程</text>
+          <text x="566" y="454" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" fill="#7b8799">占位图片 · 后续可替换真实截图</text>
+        </svg></div><div class="shot" tabindex="0"><svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="后台数据 占位图">
+          <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f62fe"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+          <rect width="640" height="480" fill="#f6f8fc"/><rect x="26" y="26" width="588" height="428" rx="28" fill="white" stroke="#e7eaf0"/>
+          <rect x="52" y="52" width="536" height="250" rx="20" fill="url(#g3)" opacity=".96"/>
+          <circle cx="94" cy="92" r="10" fill="white" opacity=".92"/><circle cx="126" cy="92" r="10" fill="white" opacity=".62"/><circle cx="158" cy="92" r="10" fill="white" opacity=".38"/>
+          <path d="M92 238 C156 170, 224 260, 302 184 S448 152, 548 220" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" opacity=".82"/>
+          <rect x="52" y="328" width="260" height="18" rx="9" fill="#24314f" opacity=".9"/><rect x="52" y="362" width="426" height="12" rx="6" fill="#b7c1d3"/><rect x="52" y="388" width="346" height="12" rx="6" fill="#d1d7e2"/>
+          <text x="566" y="430" text-anchor="end" font-size="24" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-weight="700" fill="#22304d">后台数据</text>
+          <text x="566" y="454" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" fill="#7b8799">占位图片 · 后续可替换真实截图</text>
+        </svg></div></div></div></article>
+
+          <article class="project"><div class="project-shell"><div class="project-content">
+            <div class="project-top"><div><h3>macOS 工作机会通知工具</h3><p>为提升自由职业平台信息获取效率开发的桌面工具，负责定时抓取、去重、通知、快捷复制和 DMG 打包。</p></div><div class="meta">Electron · Desktop</div></div>
+            <div class="project-grid"><div><div class="label">主要功能</div><ul><li>保存登录会话并进行本地持久化。</li><li>定时刷新职位信息并做本地去重。</li><li>接入 macOS 原生通知，及时提醒新机会。</li><li>支持快速复制职位信息、打开原始页面和桌面端打包。</li></ul></div><div><div class="label">体现能力</div><ul><li>桌面端产品从需求到安装包的完整闭环。</li><li>浏览器会话、网络请求、本地存储和系统通知整合。</li><li>针对自己的真实工作流程做自动化，而不是单纯写练习项目。</li></ul></div></div>
+            <div class="stack"><span class="tag">Electron</span><span class="tag">Node.js</span><span class="tag">TypeScript</span><span class="tag">macOS</span><span class="tag">DMG</span></div>
+          </div><div class="project-gallery" tabindex="0" aria-label="macOS 工作机会通知工具 项目图片集"><div class="shot" tabindex="0"><svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="职位列表 占位图">
+          <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#334155"/><stop offset="1" stop-color="#64748b"/></linearGradient></defs>
+          <rect width="640" height="480" fill="#f6f8fc"/><rect x="26" y="26" width="588" height="428" rx="28" fill="white" stroke="#e7eaf0"/>
+          <rect x="52" y="52" width="536" height="250" rx="20" fill="url(#g1)" opacity=".96"/>
+          <circle cx="94" cy="92" r="10" fill="white" opacity=".92"/><circle cx="126" cy="92" r="10" fill="white" opacity=".62"/><circle cx="158" cy="92" r="10" fill="white" opacity=".38"/>
+          <path d="M92 238 C156 170, 224 260, 302 184 S448 152, 548 220" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" opacity=".82"/>
+          <rect x="52" y="328" width="260" height="18" rx="9" fill="#24314f" opacity=".9"/><rect x="52" y="362" width="426" height="12" rx="6" fill="#b7c1d3"/><rect x="52" y="388" width="346" height="12" rx="6" fill="#d1d7e2"/>
+          <text x="566" y="430" text-anchor="end" font-size="24" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-weight="700" fill="#22304d">职位列表</text>
+          <text x="566" y="454" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" fill="#7b8799">占位图片 · 后续可替换真实截图</text>
+        </svg></div><div class="shot" tabindex="0"><svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="系统通知 占位图">
+          <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#334155"/><stop offset="1" stop-color="#64748b"/></linearGradient></defs>
+          <rect width="640" height="480" fill="#f6f8fc"/><rect x="26" y="26" width="588" height="428" rx="28" fill="white" stroke="#e7eaf0"/>
+          <rect x="52" y="52" width="536" height="250" rx="20" fill="url(#g2)" opacity=".96"/>
+          <circle cx="94" cy="92" r="10" fill="white" opacity=".92"/><circle cx="126" cy="92" r="10" fill="white" opacity=".62"/><circle cx="158" cy="92" r="10" fill="white" opacity=".38"/>
+          <path d="M92 238 C156 170, 224 260, 302 184 S448 152, 548 220" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" opacity=".82"/>
+          <rect x="52" y="328" width="260" height="18" rx="9" fill="#24314f" opacity=".9"/><rect x="52" y="362" width="426" height="12" rx="6" fill="#b7c1d3"/><rect x="52" y="388" width="346" height="12" rx="6" fill="#d1d7e2"/>
+          <text x="566" y="430" text-anchor="end" font-size="24" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-weight="700" fill="#22304d">系统通知</text>
+          <text x="566" y="454" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" fill="#7b8799">占位图片 · 后续可替换真实截图</text>
+        </svg></div><div class="shot" tabindex="0"><svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="桌面工具 占位图">
+          <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#334155"/><stop offset="1" stop-color="#64748b"/></linearGradient></defs>
+          <rect width="640" height="480" fill="#f6f8fc"/><rect x="26" y="26" width="588" height="428" rx="28" fill="white" stroke="#e7eaf0"/>
+          <rect x="52" y="52" width="536" height="250" rx="20" fill="url(#g3)" opacity=".96"/>
+          <circle cx="94" cy="92" r="10" fill="white" opacity=".92"/><circle cx="126" cy="92" r="10" fill="white" opacity=".62"/><circle cx="158" cy="92" r="10" fill="white" opacity=".38"/>
+          <path d="M92 238 C156 170, 224 260, 302 184 S448 152, 548 220" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" opacity=".82"/>
+          <rect x="52" y="328" width="260" height="18" rx="9" fill="#24314f" opacity=".9"/><rect x="52" y="362" width="426" height="12" rx="6" fill="#b7c1d3"/><rect x="52" y="388" width="346" height="12" rx="6" fill="#d1d7e2"/>
+          <text x="566" y="430" text-anchor="end" font-size="24" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-weight="700" fill="#22304d">桌面工具</text>
+          <text x="566" y="454" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" fill="#7b8799">占位图片 · 后续可替换真实截图</text>
+        </svg></div></div></div></article>
+
+          <article class="project"><div class="project-shell"><div class="project-content">
+            <div class="project-top"><div><h3>自行车码表 · 嵌入式交互设备</h3><p>个人长期项目，以 ESP32-S3 为主控，结合 FreeRTOS 与 LVGL 构建设备端 UI，并规划移动端配套应用。</p></div><div class="meta">Personal · Embedded UI</div></div>
+            <div class="project-grid"><div><div class="label">项目内容</div><ul><li>ESP32-S3 + FreeRTOS 多任务架构。</li><li>使用 LVGL 构建设备端交互界面。</li><li>规划导航、健康数据、传感器接入与移动端配套。</li><li>关注实际续航、设备状态与户外使用体验。</li></ul></div><div><div class="label">体现能力</div><ul><li>嵌入式实时系统、图形界面和产品交互结合。</li><li>能够长期维护并持续重构个人复杂项目。</li><li>对资源受限设备上的架构与 UI 性能有实际经验。</li></ul></div></div>
+            <div class="stack"><span class="tag">ESP32-S3</span><span class="tag">FreeRTOS</span><span class="tag">LVGL</span><span class="tag">KMP</span><span class="tag">Sensors</span></div>
+          </div><div class="project-gallery" tabindex="0" aria-label="自行车码表 项目图片集"><div class="shot" tabindex="0"><svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="设备 UI 占位图">
+          <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ea580c"/><stop offset="1" stop-color="#f59e0b"/></linearGradient></defs>
+          <rect width="640" height="480" fill="#f6f8fc"/><rect x="26" y="26" width="588" height="428" rx="28" fill="white" stroke="#e7eaf0"/>
+          <rect x="52" y="52" width="536" height="250" rx="20" fill="url(#g1)" opacity=".96"/>
+          <circle cx="94" cy="92" r="10" fill="white" opacity=".92"/><circle cx="126" cy="92" r="10" fill="white" opacity=".62"/><circle cx="158" cy="92" r="10" fill="white" opacity=".38"/>
+          <path d="M92 238 C156 170, 224 260, 302 184 S448 152, 548 220" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" opacity=".82"/>
+          <rect x="52" y="328" width="260" height="18" rx="9" fill="#24314f" opacity=".9"/><rect x="52" y="362" width="426" height="12" rx="6" fill="#b7c1d3"/><rect x="52" y="388" width="346" height="12" rx="6" fill="#d1d7e2"/>
+          <text x="566" y="430" text-anchor="end" font-size="24" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-weight="700" fill="#22304d">设备 UI</text>
+          <text x="566" y="454" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" fill="#7b8799">占位图片 · 后续可替换真实截图</text>
+        </svg></div><div class="shot" tabindex="0"><svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="码表原型 占位图">
+          <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ea580c"/><stop offset="1" stop-color="#f59e0b"/></linearGradient></defs>
+          <rect width="640" height="480" fill="#f6f8fc"/><rect x="26" y="26" width="588" height="428" rx="28" fill="white" stroke="#e7eaf0"/>
+          <rect x="52" y="52" width="536" height="250" rx="20" fill="url(#g2)" opacity=".96"/>
+          <circle cx="94" cy="92" r="10" fill="white" opacity=".92"/><circle cx="126" cy="92" r="10" fill="white" opacity=".62"/><circle cx="158" cy="92" r="10" fill="white" opacity=".38"/>
+          <path d="M92 238 C156 170, 224 260, 302 184 S448 152, 548 220" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" opacity=".82"/>
+          <rect x="52" y="328" width="260" height="18" rx="9" fill="#24314f" opacity=".9"/><rect x="52" y="362" width="426" height="12" rx="6" fill="#b7c1d3"/><rect x="52" y="388" width="346" height="12" rx="6" fill="#d1d7e2"/>
+          <text x="566" y="430" text-anchor="end" font-size="24" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-weight="700" fill="#22304d">码表原型</text>
+          <text x="566" y="454" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" fill="#7b8799">占位图片 · 后续可替换真实截图</text>
+        </svg></div><div class="shot" tabindex="0"><svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="移动端配套 占位图">
+          <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ea580c"/><stop offset="1" stop-color="#f59e0b"/></linearGradient></defs>
+          <rect width="640" height="480" fill="#f6f8fc"/><rect x="26" y="26" width="588" height="428" rx="28" fill="white" stroke="#e7eaf0"/>
+          <rect x="52" y="52" width="536" height="250" rx="20" fill="url(#g3)" opacity=".96"/>
+          <circle cx="94" cy="92" r="10" fill="white" opacity=".92"/><circle cx="126" cy="92" r="10" fill="white" opacity=".62"/><circle cx="158" cy="92" r="10" fill="white" opacity=".38"/>
+          <path d="M92 238 C156 170, 224 260, 302 184 S448 152, 548 220" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" opacity=".82"/>
+          <rect x="52" y="328" width="260" height="18" rx="9" fill="#24314f" opacity=".9"/><rect x="52" y="362" width="426" height="12" rx="6" fill="#b7c1d3"/><rect x="52" y="388" width="346" height="12" rx="6" fill="#d1d7e2"/>
+          <text x="566" y="430" text-anchor="end" font-size="24" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-weight="700" fill="#22304d">移动端配套</text>
+          <text x="566" y="454" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" fill="#7b8799">占位图片 · 后续可替换真实截图</text>
+        </svg></div></div></div></article>
+
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+  <footer>Hina · Portfolio · 2026</footer>
+</body>
+</html>

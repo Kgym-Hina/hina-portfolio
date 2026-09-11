@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Hina 的嵌入式、IoT、移动端与全栈开发作品集。"
+    />
+    <meta name="theme-color" content="#0a1225" />
+    <title>Hina · Embedded & Full-stack Portfolio</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+
+    <header class="site-header" id="top">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top" aria-label="Hina 作品集首页">
+          <span class="brand-mark">H</span>
+          <span>Hina<span class="brand-dot">.</span></span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="打开导航"
+        >
+          <span></span><span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="主要导航">
+          <a href="#about">能力</a>
+          <a href="#work">项目</a>
+          <a href="#process">方法</a>
+          <a href="#contact">联系</a>
+          <a
+            class="nav-download"
+            href="downloads/hina-portfolio-site.zip"
+            download="Hina-Portfolio-Site.zip"
+          >
+            下载 ZIP <span aria-hidden="true">↓</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section-dark">
+        <div class="hero-grid container">
+          <div class="hero-copy" data-reveal>
+            <p class="eyebrow"><span class="pulse-dot"></span> Embedded · Full-stack · Product</p>
+            <h1>把复杂系统，<em>做成能被使用的产品。</em></h1>
+            <p class="hero-lead">
+              我是 Hina，一名连接硬件、固件、客户端与后端的开发者。我的工作重点不是把技术名词堆在一起，而是把一个想法推进到可测试、可交付、可继续维护。
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#work">
+                查看代表项目 <span aria-hidden="true">↘</span>
+              </a>
+              <a
+                class="button button-ghost"
+                href="downloads/hina-portfolio-site.zip"
+                download="Hina-Portfolio-Site.zip"
+              >
+                下载项目 ZIP <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+            <div class="hero-facts" aria-label="个人信息">
+              <div>
+                <span class="fact-label">Based in</span>
+                <strong>重庆 · 中国</strong>
+              </div>
+              <div>
+                <span class="fact-label">Focus</span>
+                <strong>IoT / Apps / Systems</strong>
+              </div>
+              <div>
+                <span class="fact-label">Contact</span>
+                <a href="mailto:haotrip05@gmail.com">发一封邮件 ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual" data-reveal data-reveal-delay="120" aria-label="Tree Tilt 设备监测界面预览">
+            <div class="visual-orbit orbit-one"></div>
+            <div class="visual-orbit orbit-two"></div>
+            <div class="device-card">
+              <div class="device-card-top">
+                <span><i class="status-dot"></i> TREE TILT / LIVE</span>
+                <span>01 — 05</span>
+              </div>
+              <div class="device-image-wrap">
+                <img
+                  src="assets/images/tree-tilt.svg"
+                  alt="Tree Tilt 树木倾斜监测仪表盘示意图"
+                  width="1200"
+                  height="800"
+                />
+              </div>
+              <div class="device-readout">
+                <div><span>Shake index</span><strong>0.72</strong></div>
+                <div><span>Battery</span><strong>94%</strong></div>
+                <div><span>Link</span><strong>BLE</strong></div>
+              </div>
+            </div>
+            <div class="float-note float-note-one"><span>nRF52840</span><small>sensor node</small></div>
+            <div class="float-note float-note-two"><span>+24°</span><small>tilt angle</small></div>
+            <p class="visual-caption"><span>端到端</span> 从数据采集到可理解的决策界面</p>
+          </div>
+        </div>
+        <div class="hero-grid-line" aria-hidden="true"></div>
+      </section>
+
+      <section class="section section-light" id="about">
+        <div class="container">
+          <div class="section-heading split-heading" data-reveal>
+            <div>
+              <p class="section-kicker">01 / Capability</p>
+              <h2>一条完整链路，<br /><span>四种视角。</span></h2>
+            </div>
+            <p>
+              从板级 Bring-up 到移动端交付，我习惯站在系统整体看问题：哪里需要更稳定的接口，哪里需要更清楚的反馈，哪里值得先做一个小而真实的验证。
+            </p>
+          </div>
+
+          <div class="capability-grid">
+            <article class="capability-card" data-reveal>
+              <span class="capability-number">01</span>
+              <h3>设备与固件</h3>
+              <p>ESP32、STM32、nRF52、FreeRTOS、传感器采集、低功耗、BLE、LoRaWAN、MQTT 与硬件联调。</p>
+              <div class="capability-line"><span></span></div>
+            </article>
+            <article class="capability-card" data-reveal data-reveal-delay="80">
+              <span class="capability-number">02</span>
+              <h3>客户端与桌面端</h3>
+              <p>Flutter / Dart、Android、Electron、macOS 工具、设备配置界面与实时数据展示。</p>
+              <div class="capability-line"><span></span></div>
+            </article>
+            <article class="capability-card" data-reveal data-reveal-delay="160">
+              <span class="capability-number">03</span>
+              <h3>后端与数据</h3>
+              <p>C# / ASP.NET Core、Node.js / TypeScript、PostgreSQL、Supabase、WebSocket 与 API 设计。</p>
+              <div class="capability-line"><span></span></div>
+            </article>
+            <article class="capability-card capability-card-accent" data-reveal data-reveal-delay="240">
+              <span class="capability-number">04</span>
+              <h3>交付与沟通</h3>
+              <p>把技术问题整理成可复现的测试、明确的方案和客户可以做决定的信息。</p>
+              <div class="capability-line"><span></span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section work-section" id="work">
+        <div class="container">
+          <div class="section-heading work-heading" data-reveal>
+            <div>
+              <p class="section-kicker">02 / Selected work</p>
+              <h2>从一颗传感器，<br /><span>到一整套体验。</span></h2>
+            </div>
+            <p>
+              这些项目展示我如何处理真实约束：设备不稳定、数据需要解释、业务还在变化，以及最后必须交付给真实的人使用。
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="按领域筛选项目" data-reveal>
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">全部项目</button>
+            <button class="filter-button" type="button" data-filter="embedded" aria-pressed="false">嵌入式 / IoT</button>
+            <button class="filter-button" type="button" data-filter="app" aria-pressed="false">移动端 / 全栈</button>
+            <button class="filter-button" type="button" data-filter="desktop" aria-pressed="false">桌面工具</button>
+          </div>
+
+          <div class="project-list">
+            <article class="project-card" data-project-card data-tags="embedded iot app" data-reveal>
+              <div class="project-visual visual-blue">
+                <button
+                  class="gallery-trigger"
+                  type="button"
+                  data-image="assets/images/tree-tilt.svg"
+                  data-title="Tree Tilt · 树木倾斜与风暴摇晃监测"
+                  data-description="nRF52840 + ADXL362 + BLE 的端到端 IoT POC"
+                >
+                  <span class="image-counter">01 / 05</span>
+                  <img src="assets/images/tree-tilt.svg" alt="Tree Tilt 树木倾斜监测仪表盘" width="1200" height="800" loading="lazy" />
+                  <span class="image-action">打开图片 <span aria-hidden="true">↗</span></span>
+                </button>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span class="project-index">01</span><span class="project-client">NexAscent · IoT POC</span></div>
+                <h3>Tree Tilt <span>树木倾斜与风暴摇晃监测</span></h3>
+                <p class="project-summary">面向户外树木状态监测的物联网原型，从传感器采集、运动指标到移动端展示，完成一套可实际测试的端到端方案。</p>
+                <div class="project-columns">
+                  <div><h4>我负责</h4><p>设备端采集与 BLE 通信、Android 测试 App、实时状态展示、Shake Index 方案、LoRaWAN 扩展与电池寿命评估。</p></div>
+                  <div><h4>带来的价值</h4><p>让传感器原始数据变成客户可以直接理解和验证的测试界面，减少固件与验证工具之间的断层。</p></div>
+                </div>
+                <div class="tag-list"><span>nRF52840</span><span>ADXL362</span><span>BLE</span><span>Android</span><span>LoRaWAN</span><span>Low Power</span></div>
+              </div>
+            </article>
+
+            <article class="project-card project-card-reverse" data-project-card data-tags="embedded iot" data-reveal>
+              <div class="project-visual visual-green">
+                <button
+                  class="gallery-trigger"
+                  type="button"
+                  data-image="assets/images/nex-a200.svg"
+                  data-title="NEX-A200 / NEX-C100 · 人流与环境感知设备"
+                  data-description="STM32U0 + ToF + LoRaWAN 的设备 Bring-up 与现场验证"
+                >
+                  <span class="image-counter">02 / 05</span>
+                  <img src="assets/images/nex-a200.svg" alt="NEX-A200 人流与环境感知设备示意图" width="1200" height="800" loading="lazy" />
+                  <span class="image-action">打开图片 <span aria-hidden="true">↗</span></span>
+                </button>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span class="project-index">02</span><span class="project-client">NexAscent · Embedded</span></div>
+                <h3>NEX-A200 / NEX-C100 <span>人流与环境感知设备</span></h3>
+                <p class="project-summary">面向实际部署环境的传感设备，涉及人员检测、ToF、环境传感和 LoRa 通信，覆盖原型验证到硬件调试。</p>
+                <div class="project-columns">
+                  <div><h4>我负责</h4><p>围绕 STM32U0、RAK3172、PIR、VL53L5CX、SHT41 进行硬件与固件联调，处理初始化、复位脚、板级连接和返修问题。</p></div>
+                  <div><h4>带来的价值</h4><p>能从原理图、器件、供电与焊接一路追到固件现象，并把故障原因和处理方案翻译成客户能决策的信息。</p></div>
+                </div>
+                <div class="tag-list"><span>STM32U073</span><span>VL53L5CX</span><span>PIR</span><span>SHT41</span><span>RAK3172</span><span>LoRaWAN</span></div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-card data-tags="app fullstack" data-reveal>
+              <div class="project-visual visual-purple">
+                <button
+                  class="gallery-trigger"
+                  type="button"
+                  data-image="assets/images/laolinks.svg"
+                  data-title="LAOLINKS · 跨境物流管理平台 MVP"
+                  data-description="Flutter 客户端 + Serverpod / PostgreSQL 后端"
+                >
+                  <span class="image-counter">03 / 05</span>
+                  <img src="assets/images/laolinks.svg" alt="LAOLINKS 跨境物流管理平台界面示意图" width="1200" height="800" loading="lazy" />
+                  <span class="image-action">打开图片 <span aria-hidden="true">↗</span></span>
+                </button>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span class="project-index">03</span><span class="project-client">Flutter · Full Stack</span></div>
+                <h3>LAOLINKS <span>跨境物流管理平台 MVP</span></h3>
+                <p class="project-summary">围绕物流业务的多角色平台原型，覆盖移动端界面、数据管理、后端和实时能力，为后续业务扩展预留结构。</p>
+                <div class="project-columns">
+                  <div><h4>我负责</h4><p>使用 Flutter / Dart 构建跨平台客户端，实现角色登录、Driver / Shipper 数据管理、货源列表和筛选等核心模块。</p></div>
+                  <div><h4>带来的价值</h4><p>从业务需求快速拆出可落地的 MVP，同时处理客户端状态、数据模型与后端接口，不把交付停在 UI Demo。</p></div>
+                </div>
+                <div class="tag-list"><span>Flutter</span><span>Dart</span><span>Serverpod</span><span>PostgreSQL</span><span>WebSocket</span></div>
+              </div>
+            </article>
+
+            <article class="project-card project-card-reverse" data-project-card data-tags="desktop automation" data-reveal>
+              <div class="project-visual visual-slate">
+                <button
+                  class="gallery-trigger"
+                  type="button"
+                  data-image="assets/images/desktop-tool.svg"
+                  data-title="macOS 工作机会通知工具"
+                  data-description="Electron / Node.js 桌面自动化工具"
+                >
+                  <span class="image-counter">04 / 05</span>
+                  <img src="assets/images/desktop-tool.svg" alt="macOS 工作机会通知工具界面示意图" width="1200" height="800" loading="lazy" />
+                  <span class="image-action">打开图片 <span aria-hidden="true">↗</span></span>
+                </button>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span class="project-index">04</span><span class="project-client">Electron · Desktop</span></div>
+                <h3>macOS 工作机会通知工具 <span>把信息变成及时行动</span></h3>
+                <p class="project-summary">为提升自由职业平台信息获取效率开发的桌面工具，负责定时抓取、去重、通知、快捷复制和 DMG 打包。</p>
+                <div class="project-columns">
+                  <div><h4>主要功能</h4><p>本地保存登录会话、定时刷新职位信息、去重、接入 macOS 原生通知，并支持打开原始页面和快速复制。</p></div>
+                  <div><h4>带来的价值</h4><p>把浏览器会话、网络请求、本地存储和系统通知整合成一个能真正服务于日常工作流的桌面闭环。</p></div>
+                </div>
+                <div class="tag-list"><span>Electron</span><span>Node.js</span><span>TypeScript</span><span>macOS</span><span>DMG</span></div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-card data-tags="embedded app" data-reveal>
+              <div class="project-visual visual-orange">
+                <button
+                  class="gallery-trigger"
+                  type="button"
+                  data-image="assets/images/bike-computer.svg"
+                  data-title="自行车码表 · 嵌入式交互设备"
+                  data-description="ESP32-S3 + FreeRTOS + LVGL 的个人长期项目"
+                >
+                  <span class="image-counter">05 / 05</span>
+                  <img src="assets/images/bike-computer.svg" alt="自行车码表嵌入式交互设备示意图" width="1200" height="800" loading="lazy" />
+                  <span class="image-action">打开图片 <span aria-hidden="true">↗</span></span>
+                </button>
+              </div>
+              <div class="project-body">
+                <div class="project-topline"><span class="project-index">05</span><span class="project-client">Personal · Embedded UI</span></div>
+                <h3>自行车码表 <span>在资源受限设备上做出好体验</span></h3>
+                <p class="project-summary">以 ESP32-S3 为主控，结合 FreeRTOS 与 LVGL 构建设备端 UI，并规划导航、健康数据、传感器接入与移动端配套。</p>
+                <div class="project-columns">
+                  <div><h4>项目内容</h4><p>多任务架构、设备端交互界面、传感器与户外状态管理，同时关注续航和长期维护。</p></div>
+                  <div><h4>带来的价值</h4><p>把嵌入式实时系统、图形界面和产品交互放在同一个持续迭代的个人项目里验证。</p></div>
+                </div>
+                <div class="tag-list"><span>ESP32-S3</span><span>FreeRTOS</span><span>LVGL</span><span>KMP</span><span>Sensors</span></div>
+              </div>
+            </article>
+          </div>
+          <p class="image-note">图片为本地原创 SVG 示意图，方便 GitHub Pages 离线展示；后续可直接替换 `assets/images/` 下同名文件为真实截图。</p>
+        </div>
+      </section>
+
+      <section class="section process-section section-dark" id="process">
+        <div class="container">
+          <div class="section-heading split-heading process-heading" data-reveal>
+            <div>
+              <p class="section-kicker section-kicker-light">03 / Process</p>
+              <h2>让每一个交接点，<br /><span>都看得见。</span></h2>
+            </div>
+            <p>
+              好的系统不只在代码里。它还体现在测试怎么复现、状态怎么解释、需求怎么收敛，以及下一位接手的人能不能继续推进。
+            </p>
+          </div>
+
+          <div class="process-grid">
+            <article class="process-step" data-reveal><span>01</span><h3>Define</h3><p>先把目标、约束和可以验证的最小结果说清楚。</p></article>
+            <article class="process-step" data-reveal data-reveal-delay="80"><span>02</span><h3>Connect</h3><p>把设备、数据、客户端和接口之间的边界接起来。</p></article>
+            <article class="process-step" data-reveal data-reveal-delay="160"><span>03</span><h3>Validate</h3><p>用真实数据、真实设备和可复现的测试验证假设。</p></article>
+            <article class="process-step" data-reveal data-reveal-delay="240"><span>04</span><h3>Ship</h3><p>整理文档、交付包和下一步，让项目可以继续生长。</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container contact-card" data-reveal>
+          <div>
+            <p class="section-kicker">04 / Contact</p>
+            <h2>有一个复杂但值得做的想法？<br /><span>我们可以从一张图开始。</span></h2>
+          </div>
+          <div class="contact-actions">
+            <a class="contact-link" href="mailto:haotrip05@gmail.com">haotrip05@gmail.com <span aria-hidden="true">↗</span></a>
+            <a class="contact-link" href="https://github.com/kgym-hina" target="_blank" rel="noreferrer">github.com/kgym-hina <span aria-hidden="true">↗</span></a>
+            <a class="contact-link" href="downloads/hina-portfolio-profile.html" download="Hina-Portfolio-Profile.html">下载可分享简介 <span aria-hidden="true">↓</span></a>
+            <a class="button button-dark" href="downloads/hina-portfolio-site.zip" download="Hina-Portfolio-Site.zip">下载项目 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <span>Hina · Embedded / Software / IoT</span>
+        <span>© <span id="current-year">2026</span> · Built for the web</span>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <div class="lightbox-backdrop" data-lightbox-close></div>
+      <div class="lightbox-panel" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+        <button class="lightbox-close" type="button" aria-label="关闭图片预览" data-lightbox-close>×</button>
+        <img id="lightbox-image" src="" alt="" />
+        <div class="lightbox-caption">
+          <p class="section-kicker">Project visual</p>
+          <h2 id="lightbox-title"></h2>
+          <p id="lightbox-description"></p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

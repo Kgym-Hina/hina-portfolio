@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hina · Portfolio Profile</title>
+    <style>
+      :root { --ink:#101a32; --blue:#4059db; --mint:#159a7c; --line:#dce3ed; --muted:#68758a; }
+      * { box-sizing: border-box; }
+      body { margin:0; color:var(--ink); background:#eef2f7; font:14px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+      .page { width:min(920px,calc(100% - 32px)); margin:32px auto; padding:50px 58px; background:#fff; box-shadow:0 20px 60px rgba(19,35,74,.1); }
+      .top { display:flex; justify-content:space-between; gap:30px; align-items:flex-start; border-bottom:2px solid var(--ink); padding-bottom:26px; }
+      h1 { margin:0 0 6px; font-size:42px; letter-spacing:-.06em; line-height:1; }
+      .role { margin:0; color:var(--blue); font-weight:800; letter-spacing:.1em; text-transform:uppercase; font-size:12px; }
+      .contact { display:grid; gap:4px; text-align:right; color:var(--muted); font-size:12px; }
+      .contact a { color:var(--ink); text-decoration:none; }
+      h2 { margin:30px 0 12px; padding-bottom:7px; border-bottom:1px solid var(--line); color:var(--blue); font-size:12px; letter-spacing:.14em; text-transform:uppercase; }
+      h3 { margin:0 0 3px; font-size:16px; }
+      p { margin:0 0 11px; }
+      .summary { font-size:16px; color:#3f4d64; }
+      .grid { display:grid; grid-template-columns:1fr 1fr; gap:14px 34px; }
+      .item { padding-bottom:10px; }
+      .item p { color:var(--muted); font-size:13px; }
+      .tags { display:flex; flex-wrap:wrap; gap:6px; }
+      .tag { padding:4px 8px; color:#42539c; background:#eaf0ff; border-radius:5px; font-size:11px; }
+      .project { display:grid; grid-template-columns:190px 1fr; gap:20px; padding:16px 0; border-bottom:1px solid var(--line); }
+      .project:last-child { border-bottom:0; }
+      .project .label { color:var(--mint); font-size:11px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+      .project p { color:var(--muted); font-size:13px; }
+      .footer { margin-top:30px; padding-top:15px; color:#8290a4; border-top:1px solid var(--line); font-size:11px; }
+      @media (max-width:650px) { .page{padding:30px 24px;margin:14px auto}.top,.project{display:block}.contact{text-align:left;margin-top:18px}.grid{grid-template-columns:1fr}.project .label{margin-bottom:5px} }
+      @media print { body{background:#fff}.page{width:100%;margin:0;padding:0;box-shadow:none} }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header class="top">
+        <div>
+          <h1>Hina</h1>
+          <p class="role">Embedded · Full-stack · IoT Engineer</p>
+        </div>
+        <div class="contact">
+          <a href="mailto:haotrip05@gmail.com">haotrip05@gmail.com</a>
+          <span>+86 159 2332 3966</span>
+          <a href="https://github.com/kgym-hina">github.com/kgym-hina</a>
+          <span>Chongqing, China</span>
+        </div>
+      </header>
+
+      <section>
+        <h2>Profile</h2>
+        <p class="summary">能够把一个“能跑的想法”推进到可测试、可交付、可继续维护的产品：从传感器、固件与通信协议，到移动端、桌面端、后端服务和交付文档。</p>
+      </section>
+
+      <section>
+        <h2>Core capabilities</h2>
+        <div class="grid">
+          <div class="item"><h3>Embedded & devices</h3><p>ESP32、STM32、nRF52、FreeRTOS、传感器采集、低功耗、BLE、LoRaWAN、MQTT、硬件联调。</p></div>
+          <div class="item"><h3>Apps & desktop</h3><p>Flutter / Dart、Android、Electron、macOS 工具、设备配置界面、实时数据展示。</p></div>
+          <div class="item"><h3>Backend & data</h3><p>C# / ASP.NET Core、Node.js / TypeScript、PostgreSQL、Supabase、WebSocket。</p></div>
+          <div class="item"><h3>Delivery & communication</h3><p>测试设计、故障复现、跨层排查、客户沟通、安装包和交付文档。</p></div>
+        </div>
+        <div class="tags"><span class="tag">ESP32 / STM32</span><span class="tag">Flutter / Dart</span><span class="tag">C# / .NET</span><span class="tag">Node.js / TypeScript</span><span class="tag">BLE / LoRaWAN / MQTT</span></div>
+      </section>
+
+      <section>
+        <h2>Selected projects</h2>
+        <article class="project"><div><span class="label">01 · IoT POC</span><h3>Tree Tilt</h3></div><div><p>树木倾斜与风暴摇晃监测。基于 nRF52840 + ADXL362 完成采集与 BLE 通信，开发 Android 测试 App，参与 Shake Index、LoRaWAN 扩展与电池寿命评估。</p></div></article>
+        <article class="project"><div><span class="label">02 · Embedded</span><h3>NEX-A200 / NEX-C100</h3></div><div><p>人流与环境感知设备。围绕 STM32U0、RAK3172、PIR、VL53L5CX、SHT41 进行硬件与固件联调，处理 ToF 初始化、板级连接、返修与现场测试。</p></div></article>
+        <article class="project"><div><span class="label">03 · Full stack</span><h3>LAOLINKS MVP</h3></div><div><p>跨境物流管理平台。使用 Flutter / Dart 构建多角色客户端，以 Serverpod + PostgreSQL 组织后端数据与业务接口，为实时能力预留扩展结构。</p></div></article>
+        <article class="project"><div><span class="label">04 · Desktop</span><h3>Job Radar</h3></div><div><p>macOS 工作机会通知工具。整合本地会话、定时刷新、职位去重、原生通知、快捷复制和 DMG 打包，服务真实的自由职业工作流。</p></div></article>
+        <article class="project"><div><span class="label">05 · Personal</span><h3>自行车码表</h3></div><div><p>以 ESP32-S3 为主控，结合 FreeRTOS 与 LVGL 构建设备端交互界面，并持续规划导航、健康数据、传感器与移动端配套。</p></div></article>
+      </section>
+
+      <p class="footer">Hina · Portfolio Profile · 可在浏览器中打印为 PDF，或直接上传 HTML 文件作为作品集补充材料。</p>
+    </main>
+  </body>
+</html>
