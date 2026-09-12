@@ -121,7 +121,7 @@ const translations = {
     footerLeft: "BG8LRR · Embedded / Software / IoT",
     footerRight: "Built for the web",
     closeLightbox: "关闭图片预览",
-    modalKicker: "Project brief",
+    modalKicker: "项目简介",
     lightboxDetailLabel: "项目重点",
     lightboxFocusLabel: "技术重点",
     lightboxSourceLabel: "作品来源",
