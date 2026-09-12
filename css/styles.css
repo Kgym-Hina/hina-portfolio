@@ -1945,6 +1945,14 @@ h1 em,
 .project-card:hover .image-action,
 .gallery-trigger:focus-visible .image-action { transform: translateY(0); }
 .gallery-trigger:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; }
+.gallery-trigger--text { min-height: 248px; }
+.gallery-trigger--text::before { opacity: 1; background: linear-gradient(135deg, #26231f, #575049); }
+.text-cover { position: relative; z-index: 2; display: flex; width: 100%; height: 100%; min-height: 248px; flex-direction: column; justify-content: space-between; padding: 18px; color: var(--surface); text-align: left; }
+.text-cover small { color: rgba(255, 255, 255, 0.65); font-size: 9px; font-weight: 700; letter-spacing: 0.12em; }
+.text-cover strong { margin: auto 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.1rem, 4vw, 3.5rem); font-weight: 400; letter-spacing: -0.065em; line-height: 0.85; }
+.text-cover em { color: rgba(255, 255, 255, 0.76); font-size: 11px; font-style: normal; }
+.lightbox--text-only .lightbox-content { padding-top: 42px; }
+.lightbox-primary[hidden] { display: none; }
 
 /* The expanded project is intentionally a single vertical reading flow: visual first, then the bilingual brief. */
 .lightbox { align-items: start; overflow-y: auto; overscroll-behavior: contain; }
@@ -1962,6 +1970,35 @@ h1 em,
 .lightbox-tags { margin-top: 18px; }
 .lightbox-close { box-shadow: 0 2px 0 rgba(13, 13, 13, 0.08); }
 
+/* Portfolio edit: remove the product-landing composition in favor of a compact personal index. */
+main { display: flex; flex-direction: column; }
+.hero { order: 0; padding: 146px 0 72px; }
+.portfolio-hero { grid-template-columns: minmax(0, 780px); }
+.portfolio-hero .hero-copy { max-width: 780px; }
+.portfolio-hero h1 { max-width: 12ch; font-size: clamp(3.9rem, 8vw, 7.6rem); }
+.portfolio-hero .hero-lead { max-width: 58ch; margin-top: 28px; font-size: clamp(1rem, 1.45vw, 1.22rem); }
+.portfolio-hero .hero-facts { max-width: 670px; margin-top: 38px; padding-top: 18px; border-top: 1px solid var(--line); }
+.work-section { order: 1; padding-top: 76px; }
+.section-light { order: 2; padding-top: 76px; border-top: 1px solid var(--line); }
+.contact-section { order: 3; }
+.section-light .section-heading { margin-bottom: 44px; }
+.capability-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line); }
+.capability-card,
+.capability-card-accent { min-height: 188px; padding: 22px 20px; background: transparent; border: 0; border-right: 1px solid var(--line); border-radius: 0; }
+.capability-card:last-child { border-right: 0; }
+.capability-card h3 { margin-top: 36px; font-size: 17px; }
+.capability-card p { font-size: 12px; line-height: 1.55; }
+.capability-line { display: none; }
+.contact-card { align-items: end; border-left: 0; border-right: 0; border-radius: 0; }
+.contact-card .section-kicker { margin-bottom: 18px; }
+.contact-actions { align-items: flex-end; }
+
+@media (max-width: 1000px) {
+  .capability-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .capability-card:nth-child(2) { border-right: 0; }
+  .capability-card:nth-child(-n + 2) { border-bottom: 1px solid var(--line); }
+}
+
 @media (max-width: 1000px) {
   .project-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -1974,6 +2011,9 @@ h1 em,
   .site-nav > a { color: var(--ink); }
   .nav-download { margin: 5px 0 0; }
   .hero { padding-top: 72px; }
+  .portfolio-hero { grid-template-columns: 1fr; }
+  .portfolio-hero h1 { font-size: clamp(3.2rem, 15vw, 5.1rem); }
+  .portfolio-hero .hero-facts { gap: 18px; }
   .hero-visual { min-height: 360px; }
   .project-list { grid-template-columns: 1fr; }
   .project-card-body { min-height: 0; }
@@ -1983,6 +2023,12 @@ h1 em,
   .lightbox-primary > img { max-height: 38vh; }
   .lightbox-content { padding: 24px 20px; }
   .lightbox-meta { grid-template-columns: 1fr; gap: 16px; }
+  .capability-grid { grid-template-columns: 1fr; }
+  .capability-card,
+  .capability-card:nth-child(n) { min-height: 0; border-right: 0; border-bottom: 1px solid var(--line); }
+  .capability-card:last-child { border-bottom: 0; }
+  .contact-card { align-items: start; }
+  .contact-actions { align-items: start; }
 }
 
 @media (prefers-reduced-motion: reduce) {

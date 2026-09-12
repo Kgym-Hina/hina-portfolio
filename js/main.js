@@ -7,7 +7,7 @@ const translations = {
     pageTitle: "BG8LRR · 嵌入式与全栈开发作品集",
     pageDescription: "BG8LRR 的嵌入式、IoT、移动端与全栈开发作品集。",
     navLabel: "主要导航",
-    navAbout: "能力",
+    navAbout: "关于",
     navWork: "项目",
     navProcess: "方法",
     navContact: "联系",
@@ -16,8 +16,8 @@ const translations = {
     navClose: "关闭导航",
     languageToggleLabel: "切换语言",
     personalInfo: "个人信息",
-    heroTitle: "把复杂系统，<em>做成能被使用的产品。</em>",
-    heroLead: "我是 BG8LRR，一名连接硬件、固件、客户端与后端的开发者。我的工作重点不是把技术名词堆在一起，而是把一个想法推进到可测试、可交付、可继续维护。",
+    heroTitle: "BG8LRR<br /><em>全栈与嵌入式开发者。</em>",
+    heroLead: "一位在硬件、固件、移动端与后端之间工作的独立开发者。这里收录我完成过的公开客户项目与持续迭代的个人作品。",
     heroViewWork: "查看代表项目",
     heroDownload: "下载项目 ZIP",
     factBasedIn: "所在地",
@@ -28,9 +28,9 @@ const translations = {
     heroVisualLabel: "Tree Tilt 设备监测界面预览",
     treeTiltImageAlt: "Tree Tilt 树木倾斜监测仪表盘示意图",
     visualCaption: "<span>端到端</span> 从数据采集到可理解的决策界面",
-    capabilityKicker: "01 / Capability",
-    capabilityTitle: "一条完整链路，<br /><span>四种视角。</span>",
-    capabilityLead: "从板级 Bring-up 到移动端交付，我习惯站在系统整体看问题：哪里需要更稳定的接口，哪里需要更清楚的反馈，哪里值得先做一个小而真实的验证。",
+    capabilityKicker: "Profile",
+    capabilityTitle: "跨越硬件与软件的<br /><span>独立开发实践。</span>",
+    capabilityLead: "从板级 Bring-up 到移动端交付，我以系统整体为视角：把接口、数据与交互整理成可验证、可维护的实际作品。",
     capability1Title: "设备与固件",
     capability1Desc: "ESP32、STM32、nRF52、FreeRTOS、传感器采集、低功耗、BLE、LoRaWAN、MQTT 与硬件联调。",
     capability2Title: "客户端与桌面端",
@@ -39,9 +39,9 @@ const translations = {
     capability3Desc: "C# / ASP.NET Core、Node.js / TypeScript、PostgreSQL、Supabase、WebSocket 与 API 设计。",
     capability4Title: "交付与沟通",
     capability4Desc: "把技术问题整理成可复现的测试、明确的方案和客户可以做决定的信息。",
-    workKicker: "02 / Work archive",
-    workTitle: "所有作品，<br /><span>放进同一个画廊。</span>",
-    workLead: "真实项目素材优先展示，随后是原创项目预览。点击任一项目，在详情卡片中查看完整介绍、技术重点与来源说明。",
+    workKicker: "Selected work",
+    workTitle: "项目档案。",
+    workLead: "公开客户项目与原创实践整理在同一处。真实图片优先，点击任一项目可查看双语简介、项目重点与技术信息。",
     filterLabel: "按领域筛选项目",
     filterAll: "全部项目",
     filterUpwork: "Upwork 公开作品",
@@ -114,8 +114,8 @@ const translations = {
     process2: "把设备、数据、客户端和接口之间的边界接起来。",
     process3: "用真实数据、真实设备和可复现的测试验证假设。",
     process4: "整理文档、交付包和下一步，让项目可以继续生长。",
-    contactKicker: "04 / Contact",
-    contactTitle: "有一个复杂但值得做的想法？<br /><span>我们可以从一张图开始。</span>",
+    contactKicker: "Contact",
+    contactTitle: "有项目想聊？<br /><span>发一封邮件。</span>",
     profileDownload: "下载可分享简介",
     projectDownload: "下载项目 ZIP",
     footerLeft: "BG8LRR · Embedded / Software / IoT",
@@ -137,6 +137,21 @@ const translations = {
     realSurveillanceTitle: "Surveillance System · 警务监控集成系统",
     realSurveillanceDescription: "来自 Upwork 作品集：.NET / ASP.NET / Blazor 系统界面",
     realSurveillanceAlt: "Surveillance System 警务监控集成系统真实作品截图",
+    upworkPrinterTitle: "Company Printer · 跨平台证照与印章生成工具",
+    upworkPrinterSummary: "Flutter 桌面端业务工具，用于自动化生成营业执照与官方印章相关文档。",
+    upworkPrinterDescription: "来自 Upwork 公开作品：Flutter Desktop 业务自动化工具",
+    upworkPrinterDetail: "Upwork 公开信息将它描述为自动化生成营业执照与官方印章的 Flutter 桌面应用。",
+    upworkPrinterStack: "Flutter · 跨平台桌面端",
+    upworkSchiphalastTitle: "Schiphalast · Unity 移动端音乐节奏游戏",
+    upworkSchiphalastSummary: "基于 Unity 构建的在线移动端音乐节奏游戏。",
+    upworkSchiphalastDescription: "来自 Upwork 公开作品：在线移动端节奏游戏",
+    upworkSchiphalastDetail: "公开作品集列出该项目为使用 Unity 制作的在线移动端音乐节奏游戏。",
+    upworkSchiphalastStack: "Unity · Mobile game",
+    upworkSoonerTitle: "Sooner · 跨平台活动追踪与 AI 数据迁移",
+    upworkSoonerSummary: "带 AI 数据迁移能力的跨平台活动追踪产品。",
+    upworkSoonerDescription: "来自 Upwork 公开作品：跨平台活动追踪产品",
+    upworkSoonerDetail: "公开作品集将该项目描述为包含 AI 数据迁移能力的跨平台活动追踪应用。",
+    upworkSoonerStack: "Cross-platform · AI data migration",
   },
   en: {
     skipLink: "Skip to main content",
@@ -144,7 +159,7 @@ const translations = {
     pageTitle: "BG8LRR · Embedded & Full-stack Portfolio",
     pageDescription: "BG8LRR’s portfolio of embedded, IoT, mobile, and full-stack development work.",
     navLabel: "Primary navigation",
-    navAbout: "Capabilities",
+    navAbout: "About",
     navWork: "Work",
     navProcess: "Process",
     navContact: "Contact",
@@ -153,8 +168,8 @@ const translations = {
     navClose: "Close navigation",
     languageToggleLabel: "Switch language",
     personalInfo: "Personal information",
-    heroTitle: "Make complex systems into <em>usable products.</em>",
-    heroLead: "I’m BG8LRR, a developer who connects hardware, firmware, clients, and backends. My focus is not stacking technical terms—it’s moving an idea toward something testable, shippable, and maintainable.",
+    heroTitle: "BG8LRR<br /><em>Full-stack & embedded developer.</em>",
+    heroLead: "An independent developer working across hardware, firmware, mobile clients, and backends. This is a record of public client work and continuously evolving personal projects.",
     heroViewWork: "View selected work",
     heroDownload: "Download project ZIP",
     factBasedIn: "Based in",
@@ -165,9 +180,9 @@ const translations = {
     heroVisualLabel: "Tree Tilt monitoring interface preview",
     treeTiltImageAlt: "Tree Tilt monitoring dashboard illustration",
     visualCaption: "<span>End to end</span> From raw sensor data to a clear decision interface",
-    capabilityKicker: "01 / Capability",
-    capabilityTitle: "One complete chain,<br /><span>four ways of seeing.</span>",
-    capabilityLead: "From board bring-up to mobile delivery, I look at the whole system: where an interface needs to be more reliable, where feedback needs to be clearer, and where a small, real validation is the best next step.",
+    capabilityKicker: "Profile",
+    capabilityTitle: "Independent practice across<br /><span>hardware and software.</span>",
+    capabilityLead: "From board bring-up to mobile delivery, I work at the system level—turning interfaces, data, and interaction into practical work that can be tested and maintained.",
     capability1Title: "Devices & firmware",
     capability1Desc: "ESP32, STM32, nRF52, FreeRTOS, sensor acquisition, low power, BLE, LoRaWAN, MQTT, and hardware bring-up.",
     capability2Title: "Clients & desktop",
@@ -176,9 +191,9 @@ const translations = {
     capability3Desc: "C# / ASP.NET Core, Node.js / TypeScript, PostgreSQL, Supabase, WebSocket, and API design.",
     capability4Title: "Delivery & communication",
     capability4Desc: "Turn technical problems into reproducible tests, clear options, and information clients can act on.",
-    workKicker: "02 / Work archive",
-    workTitle: "Every project,<br /><span>in one shared gallery.</span>",
-    workLead: "Public project visuals appear first, followed by original project previews. Open any project for its complete brief, technical focus, and source note.",
+    workKicker: "Selected work",
+    workTitle: "Project archive.",
+    workLead: "Public client work and original practice live in one place. Real visuals come first; open a project for its bilingual brief, focus, and technical context.",
     filterLabel: "Filter work by discipline",
     filterAll: "All work",
     filterUpwork: "Public Upwork work",
@@ -251,8 +266,8 @@ const translations = {
     process2: "Connect the boundaries between devices, data, clients, and APIs.",
     process3: "Validate assumptions with real data, real devices, and reproducible tests.",
     process4: "Package the docs, handoff, and next step so the project can keep growing.",
-    contactKicker: "04 / Contact",
-    contactTitle: "Have a complex idea worth making?<br /><span>We can start with one diagram.</span>",
+    contactKicker: "Contact",
+    contactTitle: "Have a project in mind?<br /><span>Send an email.</span>",
     profileDownload: "Download shareable profile",
     projectDownload: "Download project ZIP",
     footerLeft: "BG8LRR · Embedded / Software / IoT",
@@ -274,6 +289,21 @@ const translations = {
     realSurveillanceTitle: "Surveillance System · Police surveillance integration",
     realSurveillanceDescription: "From the Upwork portfolio: a .NET / ASP.NET / Blazor system interface",
     realSurveillanceAlt: "Real Surveillance System portfolio screenshot",
+    upworkPrinterTitle: "Company Printer · Cross-platform license & seal generation",
+    upworkPrinterSummary: "A Flutter desktop business tool for automating business-license and official-seal documents.",
+    upworkPrinterDescription: "From the public Upwork portfolio: a Flutter Desktop business-automation tool",
+    upworkPrinterDetail: "The public Upwork entry describes a Flutter desktop application that automates business-license and official-seal generation.",
+    upworkPrinterStack: "Flutter · Cross-platform desktop",
+    upworkSchiphalastTitle: "Schiphalast · Unity mobile rhythm game",
+    upworkSchiphalastSummary: "An online mobile rhythm game built with Unity.",
+    upworkSchiphalastDescription: "From the public Upwork portfolio: an online mobile rhythm game",
+    upworkSchiphalastDetail: "The public portfolio lists this as an online mobile rhythm game built with Unity.",
+    upworkSchiphalastStack: "Unity · Mobile game",
+    upworkSoonerTitle: "Sooner · Cross-platform event tracking & AI data migration",
+    upworkSoonerSummary: "A cross-platform event tracker with AI-powered data migration.",
+    upworkSoonerDescription: "From the public Upwork portfolio: a cross-platform event-tracking product",
+    upworkSoonerDetail: "The public portfolio describes this work as a cross-platform event tracker with AI-powered data migration.",
+    upworkSoonerStack: "Cross-platform · AI data migration",
   },
 };
 
@@ -379,6 +409,7 @@ filterButtons.forEach((button) => {
 });
 
 const lightbox = document.querySelector("#lightbox");
+const lightboxPrimary = document.querySelector(".lightbox-primary");
 const lightboxImage = document.querySelector("#lightbox-image");
 const lightboxTitle = document.querySelector("#lightbox-title");
 const lightboxDescription = document.querySelector("#lightbox-description");
@@ -403,8 +434,11 @@ function setLightboxContent(trigger) {
   if (!lightboxImage || !lightboxTitle || !lightboxDescription) return;
   const image = trigger.querySelector("img");
   const title = getTriggerText(trigger, "title");
-  lightboxImage.src = trigger.dataset.image || image?.currentSrc || image?.src || "";
+  const imageSource = trigger.dataset.image || image?.currentSrc || image?.src || "";
+  lightboxImage.src = imageSource;
   lightboxImage.alt = getText(image?.dataset.i18nAlt || "") || title || getText("closeLightbox");
+  lightbox?.classList.toggle("lightbox--text-only", !imageSource);
+  if (lightboxPrimary) lightboxPrimary.hidden = !imageSource;
   lightboxTitle.textContent = title || getText("modalKicker");
   lightboxDescription.textContent = getTriggerText(trigger, "description");
   if (lightboxOverview) lightboxOverview.textContent = getTriggerText(trigger, "overview");
