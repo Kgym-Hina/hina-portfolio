@@ -1955,8 +1955,18 @@ h1 em,
 .lightbox-primary[hidden] { display: none; }
 
 /* The expanded project is intentionally a single vertical reading flow: visual first, then the bilingual brief. */
-.lightbox { align-items: start; overflow-y: auto; overscroll-behavior: contain; }
-.lightbox-panel { margin: max(22px, 4vh) auto; overflow: clip; scrollbar-gutter: stable; }
+.lightbox { align-items: center; min-height: 100dvh; overflow: hidden; }
+.lightbox-panel {
+  min-height: 0;
+  max-height: calc(100dvh - 40px);
+  margin: 20px auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+}
 .lightbox-primary { display: grid; min-height: 0; place-items: center; padding: clamp(10px, 1.6vw, 16px); }
 .lightbox-primary > img { width: auto; max-width: 100%; height: auto; max-height: min(42vh, 410px); border: 1px solid var(--line); border-radius: 8px; }
 .lightbox-content { padding: 30px 34px 34px; }
@@ -2018,7 +2028,7 @@ main { display: flex; flex-direction: column; }
   .project-list { grid-template-columns: 1fr; }
   .project-card-body { min-height: 0; }
   .lightbox { padding: 12px; }
-  .lightbox-panel { margin: 12px auto; }
+  .lightbox-panel { max-height: calc(100dvh - 24px); margin: 12px auto; }
   .lightbox-primary { padding: 8px; }
   .lightbox-primary > img { max-height: 38vh; }
   .lightbox-content { padding: 24px 20px; }
