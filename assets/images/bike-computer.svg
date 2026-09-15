@@ -1,51 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
-  <title id="title">Bicycle computer embedded UI</title>
-  <desc id="desc">An orange cycling computer concept with speed, route, heart rate and battery readouts.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#8d3b19"/>
-      <stop offset="1" stop-color="#efa02e"/>
-    </linearGradient>
-    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#101e32"/>
-      <stop offset="1" stop-color="#203b48"/>
-    </linearGradient>
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="25" stdDeviation="25" flood-color="#5b2416" flood-opacity=".38"/>
-    </filter>
-    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
-      <path d="M44 0H0V44" fill="none" stroke="#fff" stroke-opacity=".08"/>
-    </pattern>
-  </defs>
-  <rect width="1200" height="800" rx="34" fill="url(#bg)"/>
-  <rect width="1200" height="800" rx="34" fill="url(#grid)"/>
-  <circle cx="1040" cy="650" r="170" fill="#ffd697" opacity=".16"/>
-  <text x="68" y="74" fill="#ffe2ad" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">PERSONAL PROJECT / ESP32-S3 + LVGL</text>
-  <text x="68" y="128" fill="#ffffff" font-family="Arial, sans-serif" font-size="32" font-weight="700">A small screen for a bigger ride</text>
-  <rect x="95" y="188" width="458" height="458" rx="44" fill="#172235" filter="url(#shadow)"/>
-  <rect x="122" y="215" width="404" height="404" rx="30" fill="url(#screen)" stroke="#465d6f" stroke-width="3"/>
-  <text x="156" y="265" fill="#8fa8b4" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">SAT  ·  07:42</text>
-  <circle cx="463" cy="260" r="9" fill="#58e0c0"/>
-  <text x="156" y="377" fill="#ffffff" font-family="Arial, sans-serif" font-size="108" font-weight="700">32.4</text>
-  <text x="425" y="374" fill="#ffbb70" font-family="Arial, sans-serif" font-size="20" font-weight="700">KM/H</text>
-  <path d="M156 409H492" stroke="#385364"/>
-  <text x="156" y="454" fill="#8fa8b4" font-family="Arial, sans-serif" font-size="12">DISTANCE</text>
-  <text x="156" y="493" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">48.16 km</text>
-  <text x="353" y="454" fill="#8fa8b4" font-family="Arial, sans-serif" font-size="12">ELEVATION</text>
-  <text x="353" y="493" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">+386 m</text>
-  <path d="M156 542 C210 520 230 555 273 527 S350 498 393 531 S449 537 492 510" fill="none" stroke="#ffb76e" stroke-width="5" stroke-linecap="round"/>
-  <rect x="622" y="188" width="504" height="458" rx="28" fill="#ffffff" fill-opacity=".94" filter="url(#shadow)"/>
-  <text x="662" y="244" fill="#765b50" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">RIDE SUMMARY / LIVE</text>
-  <rect x="662" y="276" width="424" height="136" rx="20" fill="#fff1df"/>
-  <path d="M696 368 C758 314 784 371 834 320 S923 331 1002 295" fill="none" stroke="#db702e" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="696" cy="368" r="8" fill="#db702e"/><circle cx="1002" cy="295" r="8" fill="#58b99a"/>
-  <text x="694" y="310" fill="#92512f" font-family="Arial, sans-serif" font-size="12" font-weight="700">ROUTE</text>
-  <text x="662" y="474" fill="#765b50" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">SENSOR DATA</text>
-  <text x="662" y="527" fill="#26334b" font-family="Arial, sans-serif" font-size="27" font-weight="700">142 bpm</text>
-  <text x="878" y="527" fill="#26334b" font-family="Arial, sans-serif" font-size="27" font-weight="700">82%</text>
-  <text x="662" y="553" fill="#8b7c76" font-family="Arial, sans-serif" font-size="12">heart rate</text>
-  <text x="878" y="553" fill="#8b7c76" font-family="Arial, sans-serif" font-size="12">battery</text>
-  <path d="M662 580H1086" stroke="#e5ddd8"/>
-  <text x="662" y="612" fill="#8b7c76" font-family="Arial, sans-serif" font-size="12">ESP32-S3 · FreeRTOS · LVGL</text>
-  <path d="M50 717 C188 640 269 727 395 665 C498 615 590 705 690 666" fill="none" stroke="#ffce8d" stroke-opacity=".55" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Bicycle computer interface study</title>
+  <desc id="desc">A conceptual bicycle computer with sample speed and distance readings, alongside a route and sensor-data study. Not a photograph, screenshot or recorded ride.</desc>
+  <rect width="1200" height="900" fill="#f0f0ed"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#171717">
+    <text x="76" y="126" font-size="52" font-weight="700">Bike computer</text>
+    <text x="76" y="171" font-size="24" fill="#666663">Embedded ride interface</text>
+    <text x="968" y="126" text-anchor="end" font-size="22" fill="#666663">Personal / Embedded UI</text>
+
+    <rect x="108" y="235" width="442" height="520" rx="34" fill="#262925"/>
+    <rect x="128" y="255" width="402" height="480" rx="18" fill="#ffffff"/>
+    <text x="160" y="306" font-size="21" fill="#666663">07:42</text>
+    <rect x="445" y="289" width="47" height="20" rx="3" fill="none" stroke="#666663" stroke-width="2"/>
+    <path d="M497 295V303" stroke="#666663" stroke-width="3"/>
+    <rect x="450" y="294" width="33" height="10" rx="1" fill="#477967"/>
+    <text x="157" y="346" font-size="20" fill="#666663">Speed</text>
+    <text x="154" y="452" font-size="99" font-weight="700">32.4</text>
+    <text x="494" y="491" text-anchor="end" font-size="22" fill="#e34a2f">km/h</text>
+    <path d="M160 517H498M337 540V617" stroke="#d5d7d0" stroke-width="2"/>
+    <text x="160" y="559" font-size="18" fill="#666663">Distance</text>
+    <text x="160" y="601" font-size="30" font-weight="700">48.16</text>
+    <text x="281" y="601" font-size="18" fill="#666663">km</text>
+    <text x="365" y="559" font-size="18" fill="#666663">Elevation</text>
+    <text x="365" y="601" font-size="30" font-weight="700">386</text>
+    <text x="441" y="601" font-size="18" fill="#666663">m</text>
+    <path d="m162 688 34-11 28 6 29-26 34 8 28-18 30 15 35-30 32 13 35-12 47 14" fill="none" stroke="#477967" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="624" y="273" font-size="23" font-weight="700">Route</text>
+    <path d="M624 294H1124" stroke="#d5d7d0" stroke-width="2"/>
+    <path d="M668 451 726 451 726 378 831 378 831 435 957 435 957 351 1062 351" fill="none" stroke="#dfe3db" stroke-width="22" stroke-linejoin="round"/>
+    <path d="M668 451 726 451 726 378 831 378 831 435 957 435 957 351 1062 351" fill="none" stroke="#477967" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="668" cy="451" r="8" fill="#477967" stroke="#ffffff" stroke-width="3"/>
+    <circle cx="882" cy="435" r="8" fill="#e34a2f" stroke="#ffffff" stroke-width="3"/>
+    <circle cx="1062" cy="351" r="8" fill="#ffffff" stroke="#477967" stroke-width="3"/>
+    <text x="624" y="561" font-size="21" fill="#666663">Heart rate</text>
+    <text x="1124" y="561" text-anchor="end" font-size="34" font-weight="700">142 bpm</text>
+    <path d="M624 585H1124" stroke="#d5d7d0" stroke-width="2"/>
+    <text x="624" y="642" font-size="21" fill="#666663">Battery</text>
+    <text x="1124" y="642" text-anchor="end" font-size="34" font-weight="700">82%</text>
+    <path d="M624 666H1124" stroke="#d5d7d0" stroke-width="2"/>
+    <text x="624" y="700" font-size="21" fill="#666663">Display</text>
+    <text x="1124" y="700" text-anchor="end" font-size="25" font-weight="700">LVGL</text>
+
+    <path d="M76 827H108" stroke="#e34a2f" stroke-width="4"/>
+    <text x="126" y="835" font-size="22" fill="#666663">ESP32-S3 / FreeRTOS / LVGL</text>
+    <text x="968" y="835" text-anchor="end" font-size="19" fill="#666663">Interface study</text>
+  </g>
 </svg>

@@ -1,4 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="18" fill="#58e0c0"/>
-  <path d="M18 48V16h8l10 16 10-16h8v32h-8V29L36 44 26 29v19z" fill="#0a1225"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">BG8LRR - Circuit B</title>
+  <desc id="desc">A geometric white B with circuit-like corners and a red signal dot on a charcoal tile.</desc>
+  <rect width="64" height="64" rx="14" fill="#171717"/>
+  <path d="M16 12H34L46 24L38 32L48 42L36 54H16ZM24 20V28H31L35 24L31 20ZM24 36V46H32L37 41L32 36Z" fill="#ffffff" fill-rule="evenodd"/>
+  <circle cx="49" cy="15" r="5" fill="#e34a2f"/>
 </svg>

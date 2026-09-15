@@ -1,56 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
-  <title id="title">Tree Tilt monitoring dashboard</title>
-  <desc id="desc">A dark blue sensor dashboard with a tilt chart, device data and a tree silhouette.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#172767"/>
-      <stop offset="1" stop-color="#6e55d9"/>
-    </linearGradient>
-    <linearGradient id="chart" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#59e0c1"/>
-      <stop offset="1" stop-color="#93f2d6"/>
-    </linearGradient>
-    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#101b3d" stop-opacity=".92"/>
-      <stop offset="1" stop-color="#15244b" stop-opacity=".74"/>
-    </linearGradient>
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#0a102d" flood-opacity=".33"/>
-    </filter>
-    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
-      <path d="M42 0H0V42" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
-    </pattern>
-  </defs>
-  <rect width="1200" height="800" rx="34" fill="url(#bg)"/>
-  <rect width="1200" height="800" rx="34" fill="url(#grid)"/>
-  <circle cx="1010" cy="100" r="180" fill="#9181f2" opacity=".18"/>
-  <circle cx="1010" cy="100" r="120" fill="none" stroke="#b8aaff" stroke-opacity=".25"/>
-  <text x="68" y="76" fill="#b9c7ff" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">TREE TILT / FIELD POC</text>
-  <text x="68" y="128" fill="#ffffff" font-family="Arial, sans-serif" font-size="32" font-weight="700">Storm movement monitor</text>
-  <rect x="68" y="166" width="694" height="410" rx="24" fill="url(#panel)" stroke="#ffffff" stroke-opacity=".18" filter="url(#shadow)"/>
-  <text x="104" y="210" fill="#8f9fc8" font-family="Arial, sans-serif" font-size="14" letter-spacing="1.5">SHAKE INDEX · LAST 24 HOURS</text>
-  <text x="104" y="270" fill="#ffffff" font-family="Arial, sans-serif" font-size="60" font-weight="700">0.72</text>
-  <text x="286" y="267" fill="#59e0c1" font-family="Arial, sans-serif" font-size="15" font-weight="700">+12.4%</text>
-  <path d="M108 478H720M108 416H720M108 354H720M108 292H720" stroke="#8190b6" stroke-opacity=".18"/>
-  <path d="M108 458 C164 442 170 386 225 407 S292 326 346 361 S420 414 472 354 S538 282 588 312 S660 344 720 238" fill="none" stroke="url(#chart)" stroke-width="7" stroke-linecap="round"/>
-  <path d="M108 458 C164 442 170 386 225 407 S292 326 346 361 S420 414 472 354 S538 282 588 312 S660 344 720 238V500H108Z" fill="url(#chart)" opacity=".1"/>
-  <circle cx="720" cy="238" r="10" fill="#59e0c1" stroke="#d7fff4" stroke-width="5"/>
-  <text x="108" y="535" fill="#7182ac" font-family="Arial, sans-serif" font-size="12">00:00</text>
-  <text x="395" y="535" fill="#7182ac" font-family="Arial, sans-serif" font-size="12">12:00</text>
-  <text x="680" y="535" fill="#7182ac" font-family="Arial, sans-serif" font-size="12">NOW</text>
-  <rect x="802" y="166" width="330" height="176" rx="24" fill="#ffffff" fill-opacity=".94" filter="url(#shadow)"/>
-  <text x="838" y="210" fill="#61708d" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">CONNECTED NODE</text>
-  <text x="838" y="258" fill="#18233f" font-family="Arial, sans-serif" font-size="27" font-weight="700">NEX-TT-042</text>
-  <circle cx="1048" cy="242" r="22" fill="#d9fff4"/>
-  <circle cx="1048" cy="242" r="8" fill="#39caa7"/>
-  <text x="838" y="298" fill="#77849c" font-family="Arial, sans-serif" font-size="14">nRF52840 · BLE · ADXL362</text>
-  <rect x="802" y="372" width="330" height="204" rx="24" fill="#ffffff" fill-opacity=".94" filter="url(#shadow)"/>
-  <text x="838" y="415" fill="#61708d" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">LIVE SENSOR READOUT</text>
-  <text x="838" y="474" fill="#18233f" font-family="Arial, sans-serif" font-size="44" font-weight="700">24.6°</text>
-  <text x="1006" y="468" fill="#61708d" font-family="Arial, sans-serif" font-size="13">tilt angle</text>
-  <path d="M838 510H1092" stroke="#e1e6ef"/>
-  <text x="838" y="548" fill="#61708d" font-family="Arial, sans-serif" font-size="13">battery</text>
-  <text x="1092" y="548" text-anchor="end" fill="#18233f" font-family="Arial, sans-serif" font-size="15" font-weight="700">94%</text>
-  <path d="M82 710 C182 604 213 644 268 563 C325 479 367 611 423 571 C487 523 502 645 569 591" fill="none" stroke="#59e0c1" stroke-opacity=".5" stroke-width="3"/>
-  <path d="M82 710 C182 604 213 644 268 563 C325 479 367 611 423 571 C487 523 502 645 569 591" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="1" stroke-dasharray="8 12"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Tree Tilt monitoring interface study</title>
+  <desc id="desc">An illustrative sensor-monitoring interface with a movement chart, tilt-angle diagram and sample readings. Not a screenshot or live sensor data.</desc>
+  <rect width="1200" height="900" fill="#eef0ed"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#171717">
+    <text x="76" y="126" font-size="52" font-weight="700">Tree Tilt</text>
+    <text x="76" y="171" font-size="24" fill="#666663">Tree movement monitoring</text>
+    <text x="968" y="126" text-anchor="end" font-size="22" fill="#666663">IoT / Field POC</text>
+
+    <rect x="76" y="232" width="1048" height="526" rx="8" fill="#ffffff" stroke="#d1d5cf" stroke-width="2"/>
+    <path d="M76 306H1124M770 306V758" fill="none" stroke="#d1d5cf" stroke-width="2"/>
+    <text x="110" y="279" font-size="23" font-weight="700">Movement</text>
+    <circle cx="919" cy="271" r="5" fill="#477967"/>
+    <text x="1090" y="279" text-anchor="end" font-size="20" fill="#666663">BLE connected</text>
+
+    <text x="110" y="359" font-size="21" fill="#666663">Shake index</text>
+    <text x="106" y="436" font-size="72" font-weight="700">0.72</text>
+    <text x="720" y="359" text-anchor="end" font-size="20" fill="#666663">Last 24 hours</text>
+    <path d="M110 490H724M110 554H724M110 618H724M110 682H724" fill="none" stroke="#e4e6e1" stroke-width="2"/>
+    <path d="M112 646 150 638 186 655 224 615 262 626 300 583 338 608 376 600 414 542 452 561 490 525 528 549 566 480 604 510 642 503 680 458 720 480" fill="none" stroke="#e34a2f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="720" cy="480" r="7" fill="#e34a2f"/>
+    <text x="110" y="718" font-size="19" fill="#666663">00:00</text>
+    <text x="416" y="718" text-anchor="middle" font-size="19" fill="#666663">12:00</text>
+    <text x="724" y="718" text-anchor="end" font-size="19" fill="#666663">24:00</text>
+
+    <text x="806" y="359" font-size="21" fill="#666663">Tilt angle</text>
+    <text x="802" y="430" font-size="60" font-weight="700">24.6°</text>
+    <path d="M850 609H1050M950 609V460" fill="none" stroke="#c6cec6" stroke-width="2"/>
+    <path d="M950 609 1012 473" fill="none" stroke="#477967" stroke-width="6" stroke-linecap="round"/>
+    <path d="M950 526A83 83 0 0 1 984 533" fill="none" stroke="#e34a2f" stroke-width="4"/>
+    <circle cx="950" cy="609" r="7" fill="#171717"/>
+    <path d="M806 656H1090" stroke="#d1d5cf" stroke-width="2"/>
+    <text x="806" y="702" font-size="21" fill="#666663">Battery</text>
+    <text x="1090" y="702" text-anchor="end" font-size="26" font-weight="700">94%</text>
+
+    <path d="M76 827H108" stroke="#e34a2f" stroke-width="4"/>
+    <text x="126" y="835" font-size="22" fill="#666663">nRF52840 / ADXL362 / BLE</text>
+    <text x="968" y="835" text-anchor="end" font-size="19" fill="#666663">Interface study</text>
+  </g>
 </svg>

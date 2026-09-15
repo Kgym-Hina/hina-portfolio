@@ -1,60 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
-  <title id="title">macOS job notification tool</title>
-  <desc id="desc">A desktop job monitor illustration with a filtered list and macOS-style notification.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#1a2944"/>
-      <stop offset="1" stop-color="#5c6c86"/>
-    </linearGradient>
-    <linearGradient id="window" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#f7f9fd"/>
-      <stop offset="1" stop-color="#e7edf6"/>
-    </linearGradient>
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="22" stdDeviation="26" flood-color="#081224" flood-opacity=".4"/>
-    </filter>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".065"/>
-    </pattern>
-  </defs>
-  <rect width="1200" height="800" rx="34" fill="url(#bg)"/>
-  <rect width="1200" height="800" rx="34" fill="url(#grid)"/>
-  <text x="68" y="74" fill="#c7d5ea" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">MACOS TOOL / PERSONAL AUTOMATION</text>
-  <text x="68" y="128" fill="#ffffff" font-family="Arial, sans-serif" font-size="32" font-weight="700">New opportunities, at the right time</text>
-  <rect x="70" y="180" width="800" height="478" rx="25" fill="url(#window)" filter="url(#shadow)"/>
-  <rect x="70" y="180" width="800" height="57" rx="25" fill="#dce4ef"/>
-  <circle cx="104" cy="209" r="8" fill="#ff6f68"/><circle cx="130" cy="209" r="8" fill="#ffbf55"/><circle cx="156" cy="209" r="8" fill="#54cb82"/>
-  <text x="201" y="215" fill="#55657d" font-family="Arial, sans-serif" font-size="14" font-weight="700">Job Radar</text>
-  <rect x="100" y="267" width="168" height="42" rx="12" fill="#273b9f"/>
-  <text x="184" y="293" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="12" font-weight="700">All matches · 12</text>
-  <rect x="284" y="267" width="224" height="42" rx="12" fill="#fff" stroke="#d5deea"/>
-  <text x="396" y="293" text-anchor="middle" fill="#718097" font-family="Arial, sans-serif" font-size="12">embedded / flutter / iot</text>
-  <text x="100" y="357" fill="#718097" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">FRESH SINCE 09:40</text>
-  <rect x="100" y="379" width="716" height="64" rx="14" fill="#ffffff" stroke="#dde4ed"/>
-  <circle cx="132" cy="411" r="17" fill="#dfe5ff"/>
-  <path d="M124 411h16M132 403v16" stroke="#4059db" stroke-width="2" stroke-linecap="round"/>
-  <text x="168" y="405" fill="#24314d" font-family="Arial, sans-serif" font-size="13" font-weight="700">Embedded IoT firmware + BLE dashboard</text>
-  <text x="168" y="425" fill="#7a879b" font-family="Arial, sans-serif" font-size="11">Upwork · hourly · 3 new matches</text>
-  <rect x="100" y="456" width="716" height="64" rx="14" fill="#ffffff" stroke="#dde4ed"/>
-  <circle cx="132" cy="488" r="17" fill="#d9f7ef"/>
-  <path d="M124 488h16M132 480v16" stroke="#20a687" stroke-width="2" stroke-linecap="round"/>
-  <text x="168" y="482" fill="#24314d" font-family="Arial, sans-serif" font-size="13" font-weight="700">Flutter companion app for smart device</text>
-  <text x="168" y="502" fill="#7a879b" font-family="Arial, sans-serif" font-size="11">LinkedIn · contract · 1 new match</text>
-  <rect x="100" y="533" width="716" height="64" rx="14" fill="#ffffff" stroke="#dde4ed"/>
-  <circle cx="132" cy="565" r="17" fill="#fff0dc"/>
-  <path d="M124 565h16M132 557v16" stroke="#df8231" stroke-width="2" stroke-linecap="round"/>
-  <text x="168" y="559" fill="#24314d" font-family="Arial, sans-serif" font-size="13" font-weight="700">Prototype a low-power sensor device</text>
-  <text x="168" y="579" fill="#7a879b" font-family="Arial, sans-serif" font-size="11">Remote · fixed price · saved for later</text>
-  <rect x="888" y="244" width="254" height="194" rx="20" fill="#f5f8fd" filter="url(#shadow)"/>
-  <circle cx="934" cy="290" r="22" fill="#273b9f"/>
-  <path d="M924 291h20M934 281v20" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
-  <text x="973" y="286" fill="#24314d" font-family="Arial, sans-serif" font-size="14" font-weight="700">New match found</text>
-  <text x="973" y="309" fill="#7a879b" font-family="Arial, sans-serif" font-size="11">Job Radar · just now</text>
-  <path d="M918 340H1110" stroke="#d9e1ed"/>
-  <text x="918" y="373" fill="#24314d" font-family="Arial, sans-serif" font-size="12" font-weight="700">BLE device companion app</text>
-  <text x="918" y="398" fill="#6f7e94" font-family="Arial, sans-serif" font-size="11">Open source page  →</text>
-  <rect x="918" y="416" width="76" height="5" rx="2.5" fill="#58e0c0"/>
-  <rect x="1003" y="416" width="47" height="5" rx="2.5" fill="#dbe2ec"/>
-  <rect x="1059" y="416" width="51" height="5" rx="2.5" fill="#dbe2ec"/>
-  <text x="895" y="576" fill="#a4b1c6" font-family="Arial, sans-serif" font-size="12" letter-spacing="1.2">LOCAL · DEDUPED · NOTIFIED</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">macOS job notification interface study</title>
+  <desc id="desc">An illustrative desktop window with a compact list of sample job matches and their notification states. Not a screenshot or real job listings.</desc>
+  <rect width="1200" height="900" fill="#eeefef"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#171717">
+    <text x="76" y="126" font-size="52" font-weight="700">Job Radar</text>
+    <text x="76" y="171" font-size="24" fill="#666663">macOS job notifications</text>
+    <text x="968" y="126" text-anchor="end" font-size="22" fill="#666663">Desktop / Automation</text>
+
+    <rect x="76" y="232" width="1048" height="526" rx="8" fill="#ffffff" stroke="#d4d6d4" stroke-width="2"/>
+    <circle cx="110" cy="269" r="7" fill="#e34a2f"/>
+    <circle cx="137" cy="269" r="7" fill="#c2c5bf"/>
+    <circle cx="164" cy="269" r="7" fill="#c2c5bf"/>
+    <text x="600" y="277" text-anchor="middle" font-size="21" font-weight="700">Job Radar</text>
+    <path d="M76 306H1124" stroke="#d4d6d4" stroke-width="2"/>
+    <text x="110" y="358" font-size="23" font-weight="700">All matches</text>
+    <text x="276" y="358" font-size="22" fill="#666663">Saved</text>
+    <text x="1090" y="358" text-anchor="end" font-size="20" fill="#666663">Last sync 09:40</text>
+    <path d="M110 380H238" stroke="#e34a2f" stroke-width="3"/>
+    <path d="M110 402H1090" stroke="#d4d6d4" stroke-width="2"/>
+    <text x="110" y="440" font-size="19" fill="#666663">Opportunity</text>
+    <text x="1090" y="440" text-anchor="end" font-size="19" fill="#666663">Status</text>
+
+    <rect x="77" y="462" width="1046" height="82" fill="#f6f6f3"/>
+    <circle cx="122" cy="503" r="5" fill="#e34a2f"/>
+    <text x="149" y="511" font-size="24" font-weight="700">Embedded IoT firmware</text>
+    <text x="1090" y="511" text-anchor="end" font-size="21" fill="#477967">Notified</text>
+    <path d="M110 544H1090" stroke="#e4e5e1" stroke-width="2"/>
+    <circle cx="122" cy="587" r="5" fill="#e34a2f"/>
+    <text x="149" y="595" font-size="24" font-weight="700">Flutter companion app</text>
+    <text x="1090" y="595" text-anchor="end" font-size="21" fill="#477967">Notified</text>
+    <path d="M110 628H1090" stroke="#e4e5e1" stroke-width="2"/>
+    <circle cx="122" cy="671" r="5" fill="#b7bcb7"/>
+    <text x="149" y="679" font-size="24" font-weight="700">Low-power sensor prototype</text>
+    <text x="1090" y="679" text-anchor="end" font-size="21" fill="#666663">Saved</text>
+    <path d="M76 712H1124" stroke="#d4d6d4" stroke-width="2"/>
+    <text x="110" y="741" font-size="18" fill="#666663">3 matches</text>
+    <text x="968" y="741" text-anchor="end" font-size="18" fill="#666663">macOS notifications</text>
+
+    <path d="M76 827H108" stroke="#e34a2f" stroke-width="4"/>
+    <text x="126" y="835" font-size="22" fill="#666663">Electron / Node.js / TypeScript</text>
+    <text x="968" y="835" text-anchor="end" font-size="19" fill="#666663">Interface study</text>
+  </g>
 </svg>

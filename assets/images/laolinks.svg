@@ -1,59 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
-  <title id="title">LAOLINKS logistics platform</title>
-  <desc id="desc">A purple logistics product visual with a mobile shipment list, route map and delivery status card.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#2f267d"/>
-      <stop offset="1" stop-color="#9059e4"/>
-    </linearGradient>
-    <linearGradient id="map" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#e9e5ff"/>
-      <stop offset="1" stop-color="#d7f4f0"/>
-    </linearGradient>
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#20175c" flood-opacity=".34"/>
-    </filter>
-    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.5" fill="#fff" opacity=".17"/>
-    </pattern>
-  </defs>
-  <rect width="1200" height="800" rx="34" fill="url(#bg)"/>
-  <rect width="1200" height="800" rx="34" fill="url(#dots)"/>
-  <text x="68" y="74" fill="#d7cdff" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">LAOLINKS / MVP</text>
-  <text x="68" y="128" fill="#ffffff" font-family="Arial, sans-serif" font-size="32" font-weight="700">Move freight with less friction</text>
-  <rect x="76" y="190" width="386" height="500" rx="33" fill="#111936" filter="url(#shadow)"/>
-  <rect x="94" y="208" width="350" height="464" rx="23" fill="#f8f9ff"/>
-  <rect x="94" y="208" width="350" height="80" rx="23" fill="#6849ca"/>
-  <circle cx="134" cy="248" r="19" fill="#a88df3"/>
-  <path d="M127 248h14M134 241v14" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
-  <text x="169" y="244" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="700">Good morning, BG8LRR</text>
-  <text x="169" y="265" fill="#d8ceff" font-family="Arial, sans-serif" font-size="11">Here is your route board</text>
-  <text x="122" y="331" fill="#2b3350" font-family="Arial, sans-serif" font-size="13" font-weight="700">ACTIVE SHIPMENTS</text>
-  <rect x="118" y="350" width="302" height="76" rx="15" fill="#ede9ff"/>
-  <circle cx="148" cy="388" r="17" fill="#7556d6"/>
-  <path d="M141 388h14M148 381v14" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
-  <text x="178" y="381" fill="#2b3350" font-family="Arial, sans-serif" font-size="13" font-weight="700">Chongqing → Rotterdam</text>
-  <text x="178" y="402" fill="#7e7999" font-family="Arial, sans-serif" font-size="11">TRK-9281 · In transit</text>
-  <rect x="118" y="440" width="302" height="76" rx="15" fill="#e5faf4"/>
-  <circle cx="148" cy="478" r="17" fill="#2fb99e"/>
-  <path d="m140 478 5 5 10-12" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="178" y="471" fill="#2b3350" font-family="Arial, sans-serif" font-size="13" font-weight="700">Shenzhen → Hamburg</text>
-  <text x="178" y="492" fill="#658d84" font-family="Arial, sans-serif" font-size="11">TRK-9144 · Delivered</text>
-  <rect x="118" y="552" width="120" height="35" rx="17" fill="#2e295f"/>
-  <text x="178" y="575" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="11" font-weight="700">View all</text>
-  <rect x="507" y="190" width="617" height="500" rx="28" fill="#ffffff" fill-opacity=".95" filter="url(#shadow)"/>
-  <rect x="535" y="218" width="561" height="236" rx="19" fill="url(#map)"/>
-  <path d="M572 378 C650 286 702 419 773 319 S894 296 1046 250" fill="none" stroke="#7556d6" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 17"/>
-  <path d="M572 378 C650 286 702 419 773 319 S894 296 1046 250" fill="none" stroke="#7556d6" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="572" cy="378" r="15" fill="#7556d6" stroke="#fff" stroke-width="5"/>
-  <circle cx="1046" cy="250" r="15" fill="#2fb99e" stroke="#fff" stroke-width="5"/>
-  <circle cx="774" cy="319" r="9" fill="#fff" stroke="#7556d6" stroke-width="5"/>
-  <text x="553" y="422" fill="#5c6380" font-family="Arial, sans-serif" font-size="12" font-weight="700">CHONGQING</text>
-  <text x="995" y="222" fill="#5c6380" font-family="Arial, sans-serif" font-size="12" font-weight="700">ROTTERDAM</text>
-  <text x="535" y="494" fill="#5c6380" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">ROUTE SNAPSHOT</text>
-  <text x="535" y="542" fill="#292d49" font-family="Arial, sans-serif" font-size="34" font-weight="700">78%</text>
-  <text x="670" y="538" fill="#717994" font-family="Arial, sans-serif" font-size="13">on schedule</text>
-  <path d="M535 577H1096" stroke="#e2e5ef"/>
-  <text x="535" y="623" fill="#717994" font-family="Arial, sans-serif" font-size="13">Next checkpoint</text>
-  <text x="1096" y="623" text-anchor="end" fill="#292d49" font-family="Arial, sans-serif" font-size="14" font-weight="700">Singapore · 14:20 UTC</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">LAOLINKS logistics interface study</title>
+  <desc id="desc">An illustrative logistics interface with sample shipments and a schematic route from Chongqing to Rotterdam. Not a screenshot or actual shipment data.</desc>
+  <rect width="1200" height="900" fill="#eef0f2"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#171717">
+    <text x="76" y="126" font-size="52" font-weight="700">LAOLINKS</text>
+    <text x="76" y="171" font-size="24" fill="#666663">Cross-border logistics</text>
+    <text x="968" y="126" text-anchor="end" font-size="22" fill="#666663">Full stack / MVP</text>
+
+    <rect x="76" y="232" width="1048" height="526" rx="8" fill="#ffffff" stroke="#d3d7da" stroke-width="2"/>
+    <path d="M76 306H1124M478 306V758" fill="none" stroke="#d3d7da" stroke-width="2"/>
+    <text x="110" y="279" font-size="23" font-weight="700">Shipments</text>
+    <text x="882" y="279" font-size="20" fill="#666663">Driver</text>
+    <text x="1090" y="279" text-anchor="end" font-size="20" fill="#666663">Shipper</text>
+    <path d="M1040 305H1090" stroke="#e34a2f" stroke-width="3"/>
+
+    <rect x="77" y="335" width="400" height="176" fill="#f1f3f4"/>
+    <rect x="77" y="335" width="4" height="176" fill="#e34a2f"/>
+    <text x="110" y="377" font-size="20" fill="#666663">TRK-9281</text>
+    <text x="110" y="419" font-size="28" font-weight="700">Chongqing</text>
+    <text x="110" y="455" font-size="28" font-weight="700">Rotterdam</text>
+    <text x="110" y="489" font-size="19" fill="#666663">In transit</text>
+    <path d="M110 546H444" stroke="#d3d7da" stroke-width="2"/>
+    <text x="110" y="586" font-size="20" fill="#666663">TRK-9144</text>
+    <text x="110" y="628" font-size="28" font-weight="700">Shenzhen</text>
+    <text x="110" y="664" font-size="28" font-weight="700">Hamburg</text>
+    <text x="110" y="700" font-size="19" fill="#477967">Delivered</text>
+
+    <text x="516" y="366" font-size="21" fill="#666663">Route overview</text>
+    <path d="M548 546H658V471H847V414H1044" fill="none" stroke="#e0e5e8" stroke-width="20" stroke-linejoin="round"/>
+    <path d="M548 546H658V471H847V414H1044" fill="none" stroke="#5d7589" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="548" cy="546" r="9" fill="#5d7589" stroke="#ffffff" stroke-width="3"/>
+    <circle cx="797" cy="471" r="9" fill="#e34a2f" stroke="#ffffff" stroke-width="3"/>
+    <circle cx="1044" cy="414" r="9" fill="#ffffff" stroke="#5d7589" stroke-width="3"/>
+    <text x="530" y="588" font-size="20" fill="#666663">Chongqing</text>
+    <text x="1060" y="383" text-anchor="end" font-size="20" fill="#666663">Rotterdam</text>
+    <path d="M516 628H1090" stroke="#d3d7da" stroke-width="2"/>
+    <text x="516" y="670" font-size="20" fill="#666663">Shipment progress</text>
+    <text x="1090" y="672" text-anchor="end" font-size="29" font-weight="700">78%</text>
+    <path d="M516 708H1090" stroke="#e0e5e8" stroke-width="6"/>
+    <path d="M516 708H964" stroke="#5d7589" stroke-width="6"/>
+
+    <path d="M76 827H108" stroke="#e34a2f" stroke-width="4"/>
+    <text x="126" y="835" font-size="22" fill="#666663">Flutter / Serverpod / PostgreSQL</text>
+    <text x="968" y="835" text-anchor="end" font-size="19" fill="#666663">Interface study</text>
+  </g>
 </svg>
