@@ -16,12 +16,13 @@ const translations = {
     navClose: "关闭导航",
     languageToggleLabel: "切换语言",
     personalInfo: "个人信息",
+    heroRole: "独立开发者 · 全栈与嵌入式",
     heroTitle: "BG8LRR<br /><em>全栈与嵌入式开发者。</em>",
-    heroLead: "一位在硬件、固件、移动端与后端之间工作的独立开发者。这里收录我完成过的公开客户项目与持续迭代的个人作品。",
+    heroLead: "我做硬件，也写软件。从传感器与固件，到移动应用和后端系统。",
     heroViewWork: "查看代表项目",
     heroDownload: "下载项目 ZIP",
     factBasedIn: "所在地",
-    factLocation: "重庆 · 中国",
+    factLocation: "重庆，中国",
     factFocus: "专长",
     factContact: "联系",
     factEmail: "发一封邮件 ↗",
@@ -40,11 +41,12 @@ const translations = {
     capability4Title: "交付与沟通",
     capability4Desc: "把技术问题整理成可复现的测试、明确的方案和客户可以做决定的信息。",
     workKicker: "Selected work",
-    workTitle: "项目档案。",
+    workTitle: "作品",
+    projectCount: "{count} 个项目",
     workLead: "公开客户项目与原创实践整理在同一处。真实图片优先，点击任一项目可查看双语简介、项目重点与技术信息。",
     filterLabel: "按领域筛选项目",
-    filterAll: "全部项目",
-    filterUpwork: "Upwork 公开作品",
+    filterAll: "全部",
+    filterUpwork: "Upwork",
     filterEmbedded: "嵌入式 / IoT",
     filterApp: "移动端 / 全栈",
     filterDesktop: "桌面工具",
@@ -114,8 +116,8 @@ const translations = {
     process2: "把设备、数据、客户端和接口之间的边界接起来。",
     process3: "用真实数据、真实设备和可复现的测试验证假设。",
     process4: "整理文档、交付包和下一步，让项目可以继续生长。",
-    contactKicker: "Contact",
-    contactTitle: "有项目想聊？<br /><span>发一封邮件。</span>",
+    contactKicker: "联系",
+    contactTitle: "一起做点有意思的事。",
     profileDownload: "下载可分享简介",
     projectDownload: "下载项目 ZIP",
     footerLeft: "BG8LRR · Embedded / Software / IoT",
@@ -168,12 +170,13 @@ const translations = {
     navClose: "Close navigation",
     languageToggleLabel: "Switch language",
     personalInfo: "Personal information",
+    heroRole: "Independent developer · full-stack & embedded",
     heroTitle: "BG8LRR<br /><em>Full-stack & embedded developer.</em>",
-    heroLead: "An independent developer working across hardware, firmware, mobile clients, and backends. This is a record of public client work and continuously evolving personal projects.",
+    heroLead: "I build hardware and software, from sensors and firmware to mobile apps and backend systems.",
     heroViewWork: "View selected work",
     heroDownload: "Download project ZIP",
     factBasedIn: "Based in",
-    factLocation: "Chongqing · China",
+    factLocation: "Chongqing, China",
     factFocus: "Focus",
     factContact: "Contact",
     factEmail: "Send an email ↗",
@@ -192,11 +195,12 @@ const translations = {
     capability4Title: "Delivery & communication",
     capability4Desc: "Turn technical problems into reproducible tests, clear options, and information clients can act on.",
     workKicker: "Selected work",
-    workTitle: "Project archive.",
+    workTitle: "Work",
+    projectCount: "{count} projects",
     workLead: "Public client work and original practice live in one place. Real visuals come first; open a project for its bilingual brief, focus, and technical context.",
     filterLabel: "Filter work by discipline",
-    filterAll: "All work",
-    filterUpwork: "Public Upwork work",
+    filterAll: "All",
+    filterUpwork: "Upwork",
     filterEmbedded: "Embedded / IoT",
     filterApp: "Apps / Full stack",
     filterDesktop: "Desktop tools",
@@ -267,7 +271,7 @@ const translations = {
     process3: "Validate assumptions with real data, real devices, and reproducible tests.",
     process4: "Package the docs, handoff, and next step so the project can keep growing.",
     contactKicker: "Contact",
-    contactTitle: "Have a project in mind?<br /><span>Send an email.</span>",
+    contactTitle: "Let's make something worthwhile.",
     profileDownload: "Download shareable profile",
     projectDownload: "Download project ZIP",
     footerLeft: "BG8LRR · Embedded / Software / IoT",
@@ -389,6 +393,13 @@ if ("IntersectionObserver" in window) {
 
 const filterButtons = document.querySelectorAll("[data-filter]");
 const projectCards = document.querySelectorAll("[data-project-card]");
+const projectCount = document.querySelector("#project-count");
+
+function updateProjectCount() {
+  if (!projectCount) return;
+  const visibleCount = [...projectCards].filter((card) => !card.classList.contains("is-hidden")).length;
+  projectCount.textContent = getText("projectCount").replace("{count}", String(visibleCount));
+}
 
 filterButtons.forEach((button) => {
   button.addEventListener("click", () => {
@@ -405,6 +416,8 @@ filterButtons.forEach((button) => {
       const matches = filter === "all" || tags.includes(filter);
       card.classList.toggle("is-hidden", !matches);
     });
+
+    updateProjectCount();
   });
 });
 
@@ -536,6 +549,8 @@ function applyLanguage(nextLanguage) {
   if (languageToggle) {
     languageToggle.setAttribute("aria-pressed", String(currentLanguage === "en"));
   }
+
+  updateProjectCount();
 
   try {
     window.localStorage.setItem("bg8lrr-portfolio-language", currentLanguage);
