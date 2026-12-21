@@ -251,7 +251,7 @@ const projects = [
   },
   {
     name: "Feedback Tablet",
-    tags: ["app", "embedded"],
+    tags: ["calvin", "app", "embedded"],
     stack: ["Flutter", "Android", "MQTT"],
     images: ["issues", "feedback"],
     zh: ["在洗手间出口，我让访客评价和保洁签到共用一台平板。", "给出差评后，访客可以直接点图选出地面积水、缺纸等问题，也可以一次选好几项。我给保洁人员单独做了签到和清洁记录页面，再通过 MQTT 或 Webhook 把这些操作发到后台。", "问题上报页", "访客评分首页"],
@@ -275,7 +275,7 @@ const projects = [
   },
   {
     name: "Restroom Occupancy",
-    tags: ["embedded", "app"],
+    tags: ["calvin", "embedded", "app"],
     stack: ["Flutter", "MQTT", "STM32U073", "RAK3172"],
     images: ["lobby"],
     zh: ["在大厅里，我用一块看板把各区洗手间还剩多少空位列了出来。", "我按大厅给传感器分组，用 MQTT 接收网关上报的占用状态。调试计数器时，我把日志和无线模块通信分到两个串口，排查问题时可以同时看两边的数据。", "Flutter 大厅组件 · 测试数据"],

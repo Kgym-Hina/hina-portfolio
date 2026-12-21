@@ -3,12 +3,11 @@ const filter = $('sl-radio-group');
 const dialog = $('#detail');
 const language = $('#language');
 const expand = $('#expand');
-const preferencesKey = 'bg8lrr-portfolio-language';
+const theme = $('#theme');
 let activeTech = '';
-let lang = 'zh';
-try {
-  if (localStorage.getItem(preferencesKey) === 'en') lang = 'en';
-} catch { /* Storage is optional in private windows. */ }
+let openProject;
+let slideIndex = 0;
+let lang = preferences.language();
 
 const localized = (zh, en) => lang === 'zh' ? zh : en;
 const projectName = project => localized(project.zhName || project.name, project.name);
@@ -54,7 +53,7 @@ function addTech(container, project) {
   }
 }
 
-function showProject(project) {
+function renderDetail(project) {
   const [summary, story, ...captions] = project[lang];
   dialog.label = projectName(project);
   $('#overview').textContent = summary;
@@ -75,14 +74,21 @@ function showProject(project) {
       return button;
     });
     function select(index) {
+      slideIndex = index;
       photo.src = imagePath(project.images[index]);
       photo.alt = captions[index];
       buttons.forEach((button, i) => button.setAttribute('aria-pressed', i === index));
     }
     if (buttons.length > 1) caption.append(...buttons);
     else caption.textContent = captions[0];
-    select(0);
+    select(slideIndex);
   }
+}
+
+function showProject(project) {
+  openProject = project;
+  slideIndex = 0;
+  renderDetail(project);
   dialog.show();
 }
 
@@ -187,18 +193,36 @@ function render() {
     el.dataset.zh ??= el.textContent;
     el.textContent = el.dataset[lang];
   });
-  language.textContent = localized('EN', '中文');
-  language.setAttribute('aria-label', localized('Switch to English', '切换到中文'));
+  $('meta[name="description"]').content = localized(
+    'BG8LRR 的嵌入式、移动端与全栈开发作品集。',
+    'Embedded systems, mobile apps and full-stack projects by BG8LRR.'
+  );
+  $('#locale').textContent = localized('中', 'EN');
+  language.setAttribute('aria-label', localized('语言', 'Language'));
+  theme.setAttribute('aria-label', localized('外观', 'Appearance'));
+  language.value = preferences.mode.language;
+  theme.value = preferences.mode.theme;
   filter.label = localized('按领域筛选', 'Filter projects');
+  if (dialog.open) renderDetail(openProject);
   renderWork();
 }
 
 $('#year').textContent = new Date().getFullYear();
-language.addEventListener('click', () => {
-  lang = localized('en', 'zh');
-  try { localStorage.setItem(preferencesKey, lang); } catch { /* Session only. */ }
-  render();
+theme.addEventListener('change', () => {
+  preferences.set('theme', theme.value);
+  preferences.applyTheme();
 });
+function syncLanguage() {
+  const next = preferences.language();
+  if (lang === next) return;
+  lang = next;
+  render();
+}
+language.addEventListener('change', () => {
+  preferences.set('language', language.value);
+  syncLanguage();
+});
+window.addEventListener('languagechange', syncLanguage);
 expand.onclick = () => {
   expand.setAttribute('aria-expanded', String(expand.getAttribute('aria-expanded') !== 'true'));
   renderTags(categoryProjects());
