@@ -1,47 +1,28 @@
 # BG8LRR Portfolio
 
-一个不依赖构建工具的静态作品集网站，适合直接部署到 GitHub Pages，也可以作为 Upwork、LinkedIn 等平台的公开作品集链接。
+中英文静态作品集，直接发布到 GitHub Pages。在仓库根目录运行 `python3 -m http.server 4173 --bind 127.0.0.1`，打开 <http://127.0.0.1:4173> 预览。推送到 main 分支会触发已有部署工作流。
 
-## 项目结构
+## 更新作品
 
-```text
-.
-├── index.html                         # 网站入口
-├── css/styles.css                     # 全部页面样式
-├── js/main.js                         # 导航、筛选、语言切换、图片灯箱与滚动动画
-├── assets/images/                     # SVG 预览与本地 Upwork 作品截图
-├── downloads/bg8lrr-portfolio-profile.html # 可选的本地简介文件
-├── .github/workflows/pages.yml        # GitHub Pages 自动部署
-└── .nojekyll
+- `js/projects.js` 保存中英文作品。每项的 `name` 是项目名称，可用 `zhName` 指定中文名。`zh` 和 `en` 数组依次填写摘要、详情、每张图的图注。
+- `tags` 保存类别与项目来源。类别可多选，包括 `app`、`embedded`、`desktop`、`game` 和 `design`。来源可选 `calvin` 或 `upwork`。
+- `stack` 中的每一项自动成为技术标签。页面默认不筛选，可同时选一个类别和一个技术标签。常用标签按当前类别的出现次数排序，展开“更多”可搜索。再次点选标签取消技术筛选。
+- `images` 使用 `assets/images` 目录中的文件名，WebP 可以省略扩展名。第一张图用于封面，部分项目并排展示多张。图片为空的项目显示在列表下方，仍可筛选和打开详情。
+- `index.html` 管理个人资料与联系方式，`js/main.js` 处理语言、筛选和详情，`css/styles.css` 管理布局、玻璃材质与低速渐变动画。开启系统减少动态效果后，渐变静止。
+
+## 素材与项目归属
+
+- Calvin 系列按设备归类。Tree Tilt 首图是根据工程资料绘制的系统示意图，第二张为 Android 辅助工具的测试画面。A500 使用热图与主板渲染。B200 的 NEX Sensor Tool 在设备详情介绍。
+- 主板图来自对应 KiCad 工程。结构图来自 FreeCAD 工程预览与打印切片预览。渲染和试装图不代表已量产。
+- 应用和游戏采用工程内已有预览、商店截图、测试视图、本地运行截图或原始应用图标。涉及示例数据的截图在详情中标注。Pollution Map、AgriTech ERP、Surveillance System 使用原有 Upwork 公开素材。
+- Feedback Tablet 使用 Flutter 应用的评分和问题上报页。FrameSmith 展示抽帧工作台，Verilog Playground 展示由应用解析并仿真的半加器。
+
+## 组件库
+
+Shoelace 2.20.1 按需打包并随站点托管。正常开发和部署无需安装 npm 依赖。更新组件时，将 `assets/vendor/entry.js` 复制到临时目录，执行以下命令，并将产出的 shoelace.js 和 light.css 复制回 assets/vendor，核对 LICENSE.md。
+
+```sh
+npm install @shoelace-style/shoelace@2.20.1 esbuild@0.28.2
+npx esbuild entry.js --bundle --minify --legal-comments=inline --outfile=shoelace.js
+cp node_modules/@shoelace-style/shoelace/dist/themes/light.css .
 ```
-
-## 本地预览
-
-在仓库根目录执行：
-
-```bash
-python3 -m http.server 4173
-```
-
-然后在浏览器打开 <http://localhost:4173>。项目没有 npm 依赖，也不需要构建步骤。
-
-## 部署到 GitHub Pages
-
-1. 在 GitHub 新建一个仓库，并将本目录内容推送到 `main` 分支。
-2. 打开仓库的 **Settings → Pages**，将构建来源设置为 **GitHub Actions**。
-3. 推送后，`.github/workflows/pages.yml` 会自动发布静态文件；部署完成后，GitHub 会显示站点地址。
-
-也可以不使用 Actions，直接在 Pages 中选择 `main` 分支和 `/ (root)` 作为来源。
-
-## 图片与作品资料
-
-- 首页使用一个统一的 8 项作品画廊：有真实图片的 3 个 Upwork 公开作品排在最前，随后是 5 个原创项目预览；支持按来源或技术领域筛选。
-- 点击任意作品后，详情卡片按“顶部大图 → 双语介绍 → 项目重点 → 技术与来源”的顺序展示。Upwork 条目只整理公开可见的项目名称、界面方向和技术背景。
-- 真实截图来自已打开的 Upwork 公开作品集页面，已复制到仓库本地，因此 GitHub Pages 不依赖 Upwork 登录态或临时 URL。
-- 页面右上角支持中文 / English 切换，作品库与详情卡片均提供中英双语，选择会保存在当前浏览器中。
-- 公开 Upwork 作品与原创项目统一出现在项目墙中；含有可本地化图片的作品置于前方，其余公开项目以文字卡片归档，避免依赖需要登录态的外部图片链接。
-- 不要把客户私密截图、Upwork 私信、LinkedIn 私人内容、电话或带登录态的页面直接放进公开仓库；公开素材请先确认授权并脱敏。
-
-## 更新联系方式
-
-联系方式目前来自原始 HTML。上线前请检查 `index.html` 和 `downloads/bg8lrr-portfolio-profile.html` 中的邮箱、电话、GitHub 与个人介绍是否希望公开。

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <rect width="900" height="600" fill="#dfece4"/>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M50 520h800M185 70v450" stroke="#819c8c" stroke-width="2" stroke-dasharray="8 9"/>
+    <path d="M186 520 245 86M220 250l-90-104m101 22 79-65m-96 209 113-85" stroke="#608272" stroke-width="26"/>
+    <path d="M126 167 86 98l92 10 17-69 64 31 75-8-5 92 49 53-105 32-96-37Z" fill="#82ad91"/>
+    <path d="m126 167 82-47 51-50-64-31-17 69-92-10Z" fill="#aac6aa"/>
+    <path d="m126 167 82-47 65 119-96-37Z" fill="#548570"/>
+    <path d="M184 289h34" stroke="#436856" stroke-width="3"/>
+    <g transform="rotate(8 204 378)">
+      <rect x="163" y="327" width="84" height="104" rx="12" fill="#f9fbf8" stroke="#345c4f" stroke-width="5"/>
+      <path d="M164 343h81" stroke="#345c4f" stroke-width="3"/>
+      <circle cx="205" cy="374" r="7" fill="#de694c"/>
+    </g>
+    <path d="M245 380H356V132H466M356 300H466M356 380V468H466" stroke="#416b58" stroke-width="4"/>
+    <g fill="#f8faf7" stroke="#a2beac" stroke-width="3">
+      <rect x="466" y="77" width="355" height="110" rx="15"/>
+      <rect x="466" y="245" width="355" height="110" rx="15"/>
+      <rect x="466" y="413" width="355" height="110" rx="15"/>
+    </g>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="42" font-weight="600" fill="#254838" text-anchor="middle">
+    <text x="644" y="146">ADXL346</text>
+    <text x="644" y="314">nRF52840</text>
+    <text x="644" y="482">SD / CSV</text>
+  </g>
+</svg>

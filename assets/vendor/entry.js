@@ -1,0 +1,5 @@
+import '@shoelace-style/shoelace/dist/translations/zh-cn.js'
+import '@shoelace-style/shoelace/dist/components/button/button.js'
+import '@shoelace-style/shoelace/dist/components/radio-group/radio-group.js'
+import '@shoelace-style/shoelace/dist/components/radio-button/radio-button.js'
+import '@shoelace-style/shoelace/dist/components/dialog/dialog.js'

@@ -1,220 +1,80 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="BG8LRR 的嵌入式、IoT、移动端与全栈开发作品集。"
-    />
-    <meta name="theme-color" content="#ffffff" />
-    <title>BG8LRR · Embedded & Full-stack Portfolio</title>
-    <link rel="icon" href="assets/favicon.ico?v=circuit-b-1" sizes="16x16 32x32 48x48" />
-    <link rel="icon" href="assets/favicon.svg?v=circuit-b-1" type="image/svg+xml" sizes="any" />
-    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=circuit-b-1" sizes="180x180" />
-    <link rel="stylesheet" href="css/styles.css?v=20260915" />
-    <script src="js/main.js?v=20260915" defer></script>
-  </head>
-
-  <body>
-    <!-- Lucide icons. License: assets/lucide-license.txt -->
-    <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <defs>
-        <symbol id="icon-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></symbol>
-        <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" /><path d="M12 19V5" /></symbol>
-        <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" /><path d="M19 12H5" /></symbol>
-        <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></symbol>
-        <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></symbol>
-        <symbol id="icon-close" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol>
-      </defs>
-    </svg>
-    <a class="skip-link" href="#main-content" data-i18n="skipLink">跳到主要内容</a>
-
-    <header class="site-header" id="top">
-      <div class="container nav-wrap">
-        <a class="brand" href="#top" aria-label="BG8LRR 作品集首页" data-i18n-aria-label="brandHome">
-          <span>BG8LRR<span class="brand-dot">.</span></span>
-        </a>
-
-        <button
-          class="nav-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="site-nav"
-          aria-label="打开导航"
-          data-i18n-aria-label="navOpen"
-        >
-          <svg class="icon nav-icon-open" aria-hidden="true"><use href="#icon-menu" /></svg>
-          <svg class="icon nav-icon-close" aria-hidden="true"><use href="#icon-close" /></svg>
-        </button>
-
-        <nav class="site-nav" id="site-nav" aria-label="主要导航" data-i18n-aria-label="navLabel">
-          <a href="#work"><span data-i18n="navWork">项目</span></a>
-          <a href="#about"><span data-i18n="navAbout">关于</span></a>
-          <a href="#contact"><span data-i18n="navContact">联系</span></a>
-          <button class="language-toggle" type="button" aria-label="切换语言" aria-pressed="false" data-i18n-aria-label="languageToggleLabel">
-            <span data-lang-option="zh" class="is-active">中</span>
-            <span class="language-divider" aria-hidden="true">/</span>
-            <span data-lang-option="en">EN</span>
-          </button>
-        </nav>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BG8LRR 的嵌入式、移动端与全栈开发作品集。">
+  <meta name="theme-color" content="#d8ebfa">
+  <title>BG8LRR · 作品集</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/vendor/light.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="assets/vendor/shoelace.js"></script>
+  <script defer src="js/projects.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body id="top">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m3 6 9 7 9-7"/></symbol>
+  </svg>
+  <a class="skip" href="#work" data-en="Skip to projects">跳到作品</a>
+  <header class="wrap">
+    <nav class="glass">
+      <a href="#work" data-en="Work">作品</a>
+      <a href="#about" data-en="About">关于</a>
+      <a href="#contact" data-en="Contact">联系</a>
+    </nav>
+    <sl-button id="language" size="small" pill>EN</sl-button>
+  </header>
+  <main class="wrap">
+    <section id="about">
+      <h1>BG8LRR<span>.</span></h1>
+      <p data-en="Independent developer · Embedded systems & full stack">独立开发者 · 嵌入式与全栈</p>
+      <div class="links">
+        <span><svg><use href="#pin"/></svg><span data-en="Chongqing, China">中国重庆</span></span>
+        <a href="mailto:haotrip05@gmail.com"><svg><use href="#mail"/></svg>haotrip05@gmail.com</a>
+        <a href="https://github.com/kgym-hina" target="_blank" rel="noreferrer">GitHub <svg><use href="#arrow"/></svg></a>
       </div>
-    </header>
-
-    <main id="main-content">
-      <section class="profile-intro" id="about" aria-labelledby="profile-name">
-        <div class="container intro-layout">
-          <div class="intro-copy">
-            <h1 id="profile-name">BG8LRR<span class="brand-dot">.</span></h1>
-            <p class="intro-role" data-i18n="heroRole">独立开发者 · 全栈与嵌入式</p>
-            <p class="hero-lead" data-i18n="heroLead">
-              我做硬件，也写软件。从传感器与固件，到移动应用和后端系统。
-            </p>
-          </div>
-          <div class="intro-meta" aria-label="个人信息" data-i18n-aria-label="personalInfo">
-            <p class="intro-location" data-i18n="factLocation">重庆，中国</p>
-            <a href="mailto:haotrip05@gmail.com">haotrip05@gmail.com <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></a>
-            <a href="https://github.com/kgym-hina" target="_blank" rel="noreferrer">GitHub <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></a>
-          </div>
-        </div>
-      </section>
-
-      <section class="work-section" id="work" aria-labelledby="work-title">
-        <div class="container">
-          <div class="section-heading work-heading">
-            <h2 id="work-title" data-i18n="workTitle">作品</h2>
-            <span class="project-count" id="project-count" role="status" aria-live="polite" aria-atomic="true">11 个项目</span>
-          </div>
-
-          <div class="filter-bar" role="group" aria-label="按领域筛选项目" data-i18n-aria-label="filterLabel">
-            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true" data-i18n="filterAll">全部</button>
-            <button class="filter-button" type="button" data-filter="upwork" aria-pressed="false" data-i18n="filterUpwork">Upwork</button>
-            <button class="filter-button" type="button" data-filter="embedded" aria-pressed="false" data-i18n="filterEmbedded">嵌入式 / IoT</button>
-            <button class="filter-button" type="button" data-filter="app" aria-pressed="false" data-i18n="filterApp">移动端 / 全栈</button>
-            <button class="filter-button" type="button" data-filter="desktop" aria-pressed="false" data-i18n="filterDesktop">桌面工具</button>
-          </div>
-
-          <div class="project-list">
-            <article class="project-card project-card--real" data-project-card data-tags="upwork app fullstack">
-              <button class="gallery-trigger" type="button" data-image="assets/images/upwork-pollution-map.jpg" data-title-key="realPollutionTitle" data-description-key="realPollutionDescription" data-overview-key="realPollutionSummary" data-detail-key="realPollutionDetail" data-focus-key="realPollutionStack" data-source-key="sourceUpwork" data-tags-list="Flutter|Hong Kong map|Mobile UI">
-                <span class="image-counter">01 / 11</span><img src="assets/images/upwork-pollution-map.jpg" alt="Pollution Map 香港污染感知导航地图真实作品截图" data-i18n-alt="realPollutionAlt" width="1000" height="750" loading="lazy" /><span class="image-action"><span data-i18n="openProject">查看详情</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></span>
-              </button>
-              <div class="project-card-body"><div class="project-topline"><span class="project-index">01</span><span class="project-client" data-i18n="upworkSourceLabel">Upwork / 公开作品</span></div><h3 data-i18n="realPollutionTitle">Pollution Map · 香港污染感知导航地图</h3><p data-i18n="realPollutionSummary">Flutter 移动端地图体验，将污染信息、地点与导航式交互放进一张可探索的香港地图。</p></div>
-            </article>
-
-            <article class="project-card project-card--real" data-project-card data-tags="upwork app fullstack">
-              <button class="gallery-trigger" type="button" data-image="assets/images/upwork-agritech-erp.jpg" data-title-key="realAgriTitle" data-description-key="realAgriDescription" data-overview-key="realAgriSummary" data-detail-key="realAgriDetail" data-focus-key="realAgriStack" data-source-key="sourceUpwork" data-tags-list="ERP|Agriculture|Multi-platform">
-                <span class="image-counter">02 / 11</span><img src="assets/images/upwork-agritech-erp.jpg" alt="AgriTech ERP 多平台农业管理系统真实作品截图" data-i18n-alt="realAgriAlt" width="1000" height="750" loading="lazy" /><span class="image-action"><span data-i18n="openProject">查看详情</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></span>
-              </button>
-              <div class="project-card-body"><div class="project-topline"><span class="project-index">02</span><span class="project-client" data-i18n="upworkSourceLabel">Upwork / 公开作品</span></div><h3 data-i18n="realAgriTitle">AgriTech ERP · 多平台农业管理系统</h3><p data-i18n="realAgriSummary">多平台农业管理系统的业务界面，强调角色、数据与日常运营流程的统一。</p></div>
-            </article>
-
-            <article class="project-card project-card--real" data-project-card data-tags="upwork app fullstack">
-              <button class="gallery-trigger" type="button" data-image="assets/images/upwork-surveillance-system.jpg" data-title-key="realSurveillanceTitle" data-description-key="realSurveillanceDescription" data-overview-key="realSurveillanceSummary" data-detail-key="realSurveillanceDetail" data-focus-key="realSurveillanceStack" data-source-key="sourceUpwork" data-tags-list=".NET|ASP.NET|Blazor">
-                <span class="image-counter">03 / 11</span><img src="assets/images/upwork-surveillance-system.jpg" alt="Surveillance System 警务监控集成系统真实作品截图" data-i18n-alt="realSurveillanceAlt" width="1000" height="750" loading="lazy" /><span class="image-action"><span data-i18n="openProject">查看详情</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></span>
-              </button>
-              <div class="project-card-body"><div class="project-topline"><span class="project-index">03</span><span class="project-client" data-i18n="upworkSourceLabel">Upwork / 公开作品</span></div><h3 data-i18n="realSurveillanceTitle">Surveillance System · 警务监控集成系统</h3><p data-i18n="realSurveillanceSummary">.NET / ASP.NET / Blazor 方向的警务监控集成界面，关注受保护连接与可操作的系统状态。</p></div>
-            </article>
-
-            <article class="project-card" data-project-card data-tags="embedded iot app">
-              <button class="gallery-trigger" type="button" data-image="assets/images/tree-tilt.svg?v=editorial-1" data-title-key="project1ModalTitle" data-description-key="project1ModalDescription" data-overview-key="project1Summary" data-detail-key="project1Detail1" data-focus-key="project1Focus" data-source-key="sourceOriginal" data-tags-list="nRF52840|ADXL362|BLE|Android|LoRaWAN">
-                <img src="assets/images/tree-tilt.svg?v=editorial-1" alt="Tree Tilt 树木倾斜监测仪表盘示意图" data-i18n-alt="project1ImageAlt" width="1200" height="900" loading="lazy" /><span class="image-action"><span data-i18n="openProject">查看详情</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></span>
-              </button>
-              <div class="project-card-body"><div class="project-topline"><span class="project-index">04</span><span class="project-client">NexAscent · IoT POC</span></div><h3 data-i18n="project1Title" data-i18n-html="true">Tree Tilt <span>树木倾斜与风暴摇晃监测</span></h3><p data-i18n="project1Summary">面向户外树木状态监测的物联网原型，从传感器采集、运动指标到移动端展示，完成一套可实际测试的端到端方案。</p></div>
-            </article>
-
-            <article class="project-card" data-project-card data-tags="embedded iot">
-              <button class="gallery-trigger" type="button" data-image="assets/images/nex-a200.svg?v=editorial-1" data-title-key="project2ModalTitle" data-description-key="project2ModalDescription" data-overview-key="project2Summary" data-detail-key="project2Detail1" data-focus-key="project2Focus" data-source-key="sourceOriginal" data-tags-list="STM32U073|VL53L5CX|PIR|SHT41|LoRaWAN">
-                <img src="assets/images/nex-a200.svg?v=editorial-1" alt="NEX-A200 人流与环境感知设备示意图" data-i18n-alt="project2ImageAlt" width="1200" height="900" loading="lazy" /><span class="image-action"><span data-i18n="openProject">查看详情</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></span>
-              </button>
-              <div class="project-card-body"><div class="project-topline"><span class="project-index">05</span><span class="project-client">NexAscent · Embedded</span></div><h3 data-i18n="project2Title" data-i18n-html="true">NEX-A200 / NEX-C100 <span>人流与环境感知设备</span></h3><p data-i18n="project2Summary">面向实际部署环境的传感设备，涉及人员检测、ToF、环境传感和 LoRa 通信，覆盖原型验证到硬件调试。</p></div>
-            </article>
-
-            <article class="project-card" data-project-card data-tags="app fullstack">
-              <button class="gallery-trigger" type="button" data-image="assets/images/laolinks.svg?v=editorial-1" data-title-key="project3ModalTitle" data-description-key="project3ModalDescription" data-overview-key="project3Summary" data-detail-key="project3Detail1" data-focus-key="project3Focus" data-source-key="sourceOriginal" data-tags-list="Flutter|Dart|Serverpod|PostgreSQL|WebSocket">
-                <img src="assets/images/laolinks.svg?v=editorial-1" alt="LAOLINKS 跨境物流管理平台界面示意图" data-i18n-alt="project3ImageAlt" width="1200" height="900" loading="lazy" /><span class="image-action"><span data-i18n="openProject">查看详情</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></span>
-              </button>
-              <div class="project-card-body"><div class="project-topline"><span class="project-index">06</span><span class="project-client">Flutter · Full Stack</span></div><h3 data-i18n="project3Title" data-i18n-html="true">LAOLINKS <span>跨境物流管理平台 MVP</span></h3><p data-i18n="project3Summary">围绕物流业务的多角色平台原型，覆盖移动端界面、数据管理、后端和实时能力，为后续业务扩展预留结构。</p></div>
-            </article>
-
-            <article class="project-card" data-project-card data-tags="desktop automation">
-              <button class="gallery-trigger" type="button" data-image="assets/images/desktop-tool.svg?v=editorial-1" data-title-key="project4ModalTitle" data-description-key="project4ModalDescription" data-overview-key="project4Summary" data-detail-key="project4Detail1" data-focus-key="project4Focus" data-source-key="sourceOriginal" data-tags-list="Electron|Node.js|TypeScript|macOS|DMG">
-                <img src="assets/images/desktop-tool.svg?v=editorial-1" alt="macOS 工作机会通知工具界面示意图" data-i18n-alt="project4ImageAlt" width="1200" height="900" loading="lazy" /><span class="image-action"><span data-i18n="openProject">查看详情</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></span>
-              </button>
-              <div class="project-card-body"><div class="project-topline"><span class="project-index">07</span><span class="project-client">Electron · Desktop</span></div><h3 data-i18n="project4Title" data-i18n-html="true">macOS 工作机会通知工具 <span>把信息变成及时行动</span></h3><p data-i18n="project4Summary">为提升自由职业平台信息获取效率开发的桌面工具，负责定时抓取、去重、通知、快捷复制和 DMG 打包。</p></div>
-            </article>
-
-            <article class="project-card" data-project-card data-tags="embedded app">
-              <button class="gallery-trigger" type="button" data-image="assets/images/bike-computer.svg?v=editorial-1" data-title-key="project5ModalTitle" data-description-key="project5ModalDescription" data-overview-key="project5Summary" data-detail-key="project5Detail1" data-focus-key="project5Focus" data-source-key="sourceOriginal" data-tags-list="ESP32-S3|FreeRTOS|LVGL|KMP|Sensors">
-                <img src="assets/images/bike-computer.svg?v=editorial-1" alt="自行车码表嵌入式交互设备示意图" data-i18n-alt="project5ImageAlt" width="1200" height="900" loading="lazy" /><span class="image-action"><span data-i18n="openProject">查看详情</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></span>
-              </button>
-              <div class="project-card-body"><div class="project-topline"><span class="project-index">08</span><span class="project-client">Personal · Embedded UI</span></div><h3 data-i18n="project5Title" data-i18n-html="true">自行车码表 <span>在资源受限设备上做出好体验</span></h3><p data-i18n="project5Summary">以 ESP32-S3 为主控，结合 FreeRTOS 与 LVGL 构建设备端 UI，并规划导航、健康数据、传感器接入与移动端配套。</p></div>
-            </article>
-
-            <article class="project-card project-card--text" data-project-card data-tags="upwork desktop app">
-              <button class="gallery-trigger gallery-trigger--text" type="button" data-title-key="upworkPrinterTitle" data-description-key="upworkPrinterDescription" data-overview-key="upworkPrinterSummary" data-detail-key="upworkPrinterDetail" data-focus-key="upworkPrinterStack" data-source-key="sourceUpwork" data-tags-list="Flutter|Desktop|Windows|macOS|Linux">
-                <span class="image-counter">09 / 11</span><span class="text-cover"><small>UPWORK / PUBLIC WORK</small><strong>Company<br />Printer</strong><em data-i18n="openProject">查看详情</em></span>
-              </button>
-              <div class="project-card-body"><div class="project-topline"><span class="project-index">09</span><span class="project-client" data-i18n="upworkSourceLabel">Upwork / 公开作品</span></div><h3 data-i18n="upworkPrinterTitle">Company Printer · 跨平台证照与印章生成工具</h3><p data-i18n="upworkPrinterSummary">Flutter 桌面端业务工具，用于自动化生成营业执照与官方印章相关文档。</p></div>
-            </article>
-
-            <article class="project-card project-card--text" data-project-card data-tags="upwork app">
-              <button class="gallery-trigger gallery-trigger--text" type="button" data-title-key="upworkSchiphalastTitle" data-description-key="upworkSchiphalastDescription" data-overview-key="upworkSchiphalastSummary" data-detail-key="upworkSchiphalastDetail" data-focus-key="upworkSchiphalastStack" data-source-key="sourceUpwork" data-tags-list="Unity|Mobile game|Rhythm game">
-                <span class="image-counter">10 / 11</span><span class="text-cover"><small>UPWORK / PUBLIC WORK</small><strong>Schiphalast</strong><em data-i18n="openProject">查看详情</em></span>
-              </button>
-              <div class="project-card-body"><div class="project-topline"><span class="project-index">10</span><span class="project-client" data-i18n="upworkSourceLabel">Upwork / 公开作品</span></div><h3 data-i18n="upworkSchiphalastTitle">Schiphalast · Unity 移动端音乐节奏游戏</h3><p data-i18n="upworkSchiphalastSummary">基于 Unity 构建的在线移动端音乐节奏游戏。</p></div>
-            </article>
-
-            <article class="project-card project-card--text" data-project-card data-tags="upwork app fullstack">
-              <button class="gallery-trigger gallery-trigger--text" type="button" data-title-key="upworkSoonerTitle" data-description-key="upworkSoonerDescription" data-overview-key="upworkSoonerSummary" data-detail-key="upworkSoonerDetail" data-focus-key="upworkSoonerStack" data-source-key="sourceUpwork" data-tags-list="Cross-platform|AI|Data migration|Events">
-                <span class="image-counter">11 / 11</span><span class="text-cover"><small>UPWORK / PUBLIC WORK</small><strong>Sooner</strong><em data-i18n="openProject">查看详情</em></span>
-              </button>
-              <div class="project-card-body"><div class="project-topline"><span class="project-index">11</span><span class="project-client" data-i18n="upworkSourceLabel">Upwork / 公开作品</span></div><h3 data-i18n="upworkSoonerTitle">Sooner · 跨平台活动追踪与 AI 数据迁移</h3><p data-i18n="upworkSoonerSummary">带 AI 数据迁移能力的跨平台活动追踪产品。</p></div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="contact-section" id="contact">
-        <div class="container contact-card">
-          <div>
-            <p class="section-kicker" data-i18n="contactKicker">联系</p>
-            <h2 data-i18n="contactTitle">一起做点有意思的事。</h2>
-          </div>
-          <div class="contact-actions">
-            <a class="contact-link" href="mailto:haotrip05@gmail.com">haotrip05@gmail.com <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></a>
-            <a class="contact-link" href="https://github.com/kgym-hina" target="_blank" rel="noreferrer">github.com/kgym-hina <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right" /></svg></a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-wrap">
-        <span>BG8LRR</span>
-        <span>© <span id="current-year">2026</span></span>
+    </section>
+    <section id="work">
+      <div class="toolbar">
+        <h2><span data-en="Projects">作品</span> <small role="status" aria-live="polite"></small></h2>
+        <sl-radio-group class="glass" label="按领域筛选" value="all" size="small">
+          <sl-radio-button value="all" data-en="All">全部</sl-radio-button>
+          <sl-radio-button value="embedded" data-en="Embedded">嵌入式</sl-radio-button>
+          <sl-radio-button value="app" data-en="Apps & web">应用与全栈</sl-radio-button>
+          <sl-radio-button value="desktop" data-en="Desktop">桌面端</sl-radio-button>
+          <sl-radio-button value="game" data-en="Games">游戏</sl-radio-button>
+          <sl-radio-button value="design" data-en="3D design">结构设计</sl-radio-button>
+          <sl-radio-button value="calvin">Calvin</sl-radio-button>
+          <sl-radio-button value="upwork">Upwork</sl-radio-button>
+        </sl-radio-group>
       </div>
-    </footer>
-
-    <div class="lightbox" id="lightbox" hidden>
-      <div class="lightbox-backdrop" data-lightbox-close></div>
-      <div class="lightbox-panel" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-describedby="lightbox-description" tabindex="0">
-        <button class="lightbox-close" type="button" aria-label="关闭图片预览" data-i18n-aria-label="closeLightbox" data-lightbox-close><svg class="icon" aria-hidden="true"><use href="#icon-close" /></svg></button>
-        <div class="lightbox-primary">
-          <img id="lightbox-image" src="" alt="" />
-        </div>
-        <div class="lightbox-content">
-          <div class="lightbox-caption">
-            <p class="section-kicker" data-i18n="modalKicker">项目简介</p>
-            <h2 id="lightbox-title"></h2>
-            <p id="lightbox-description"></p>
-          </div>
-          <p class="lightbox-overview" id="lightbox-overview"></p>
-          <div class="lightbox-detail"><span data-i18n="lightboxDetailLabel">项目重点</span><p id="lightbox-detail"></p></div>
-          <div class="lightbox-meta"><div><span data-i18n="lightboxFocusLabel">技术重点</span><strong id="lightbox-focus"></strong></div><div><span data-i18n="lightboxSourceLabel">作品来源</span><strong id="lightbox-source"></strong></div></div>
-          <div class="lightbox-tags" id="lightbox-tags" aria-label="项目技术标签" data-i18n-aria-label="lightboxTagsLabel"></div>
-        </div>
+      <div class="technologies">
+        <span id="tech-label" data-en="Stack">技术栈</span>
+        <div id="tags" role="group" aria-labelledby="tech-label"></div>
+        <button id="expand" aria-expanded="false" aria-controls="more-tags"></button>
+        <div id="more-tags" class="glass" role="group" aria-labelledby="tech-label" hidden></div>
       </div>
-    </div>
-  </body>
+      <div id="projects"></div>
+      <div id="index"></div>
+    </section>
+  </main>
+  <footer id="contact" class="wrap">
+    <h2 data-en="Contact">联系</h2>
+    <a href="mailto:haotrip05@gmail.com">haotrip05@gmail.com <svg><use href="#arrow"/></svg></a>
+    <a href="https://github.com/kgym-hina" target="_blank" rel="noreferrer">github.com/kgym-hina <svg><use href="#arrow"/></svg></a>
+    <a href="#top">© <span id="year"></span> BG8LRR ↑</a>
+  </footer>
+  <sl-dialog id="detail">
+    <div id="slides"></div>
+    <p id="caption"></p>
+    <p id="overview"></p>
+    <p id="story"></p>
+    <div id="stack"></div>
+  </sl-dialog>
+</body>
 </html>
